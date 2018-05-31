@@ -1,8 +1,8 @@
 `sudo apt-get install git`
 
-`sudo git clone https://github.com/GhostWriters/DockSTARTer /opt/DockSTARTer`
+`sudo git clone https://github.com/GhostWriters/DockSTARTer ~/.docker/DockSTARTer`
 
-`cd /opt/DockSTARTer`
+`cd ~/.docker/DockSTARTer`
 
 `sudo bash docker-install.sh`
 
@@ -12,7 +12,7 @@ Wait for it to return to a prompt saying you will need to logout and back in for
 
 Once rebooted
 
-`cd /opt/DockSTARTer/compose`
+`cd ~/.docker/DockSTARTer/compose`
 
 `cp .env.example .env`
 
