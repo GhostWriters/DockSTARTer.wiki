@@ -30,6 +30,6 @@ You will need to fill out all the blanks for the relevant apps you'll be using, 
 
 The last step is to run
  
-`sudo bash generate-yml.sh`
+`bash generate-yml.sh`
  
 which will start all your containers.
