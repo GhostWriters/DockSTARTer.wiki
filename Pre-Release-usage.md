@@ -16,13 +16,13 @@ Once rebooted
 
 `cp .env.example .env`
 
-``cp mypc.conf.example `hostname`.conf``
+`cp mypc.conf.example ${HOSTNAME}.conf`
 
 You need to edit both of those new created files.
 
-``sudo nano `hostname`.conf``
+`sudo nano ${HOSTNAME}.conf`
 
-The `` `hostname`.conf`` file needs to list which apps you want, one app per line. You can comment out the ones you don't want. The example file does not have every app listed (there are more in the apps folder)
+The `${HOSTNAME}.conf` file needs to list which apps you want, one app per line. You can comment out the ones you don't want. The example file does not have every app listed (there are more in the apps folder)
 
 `sudo nano .env`
 
