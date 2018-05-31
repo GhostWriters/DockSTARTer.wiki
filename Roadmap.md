@@ -1,7 +1,5 @@
-### Pre-Release
-
+## Pre-Release
 _(these are done, will be considered part of 1.0 on release)_
-
 -   [x] Docker install script
 -   [x] Docker app templates
 -   [x] Config file stores selected apps
@@ -12,15 +10,13 @@ _(these are done, will be considered part of 1.0 on release)_
 -   [x] Improve install script
 -   -   [x] Run apt update/upgrade
 -   -   [x] Run as root
--   [x] Handle multiple architectures
 -   [x] Include additional configs for letsencrypt container (PRs are being sent in to the repo for inclusion, some already accepted, will keep at this as needed)
 -   [x] Documentation
 -   -   [x] License
 
-### 1.0
-
+## 1.0
 _(this is the active to-do list, not specifically in any order)_
-
+-   [ ] Handle multiple architectures (ARM still needs work due to yq dependency)
 -   [ ] Menu to make selection easy
 -   -   [ ] Prompt to fill in environment variables
 -   -   -   [ ] Prompt to set timezone
@@ -51,9 +47,7 @@ _(this is the active to-do list, not specifically in any order)_
 -   -   -   [ ] Shellcheck
 -   -   -   [ ] Bashate 
 
-### 1.1
-
+## 1.1
 _(these are plans for the future)_
-
 -   [ ] [???](http://knowyourmeme.com/memes/profit)
 -   [ ] [Profit](http://knowyourmeme.com/memes/profit)
