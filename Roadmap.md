@@ -7,16 +7,20 @@ _(these are done, will be considered part of 1.0 on release)_
 -   [x] Config file stores selected apps
 -   [x] Allow app.override.yml files to be used
 -   [x] Consider alternative handling of `hostname` (maybe subfolder?) to avoid using `-f` in `docker-compose up -d`
--   [x] Top 10+ LSIO containers (excluding deprecated)
+-   [x] More app templates
+-   -   [x] Top 10+ LSIO containers (excluding deprecated)
 -   [x] Improve install script
 -   -   [x] Run apt update/upgrade
 -   -   [x] Run as root
+-   [x] Handle multiple architectures
+-   [x] Include additional configs for letsencrypt container (PRs are being sent in to the repo for inclusion, some already accepted, will keep at this as needed)
+-   [x] Documentation
+-   -   [x] License
 
 ### 1.0
 
 _(this is the active to-do list, not specifically in any order)_
 
--   [ ] Handle multiple architectures
 -   [ ] Menu to make selection easy
 -   -   [ ] Prompt to fill in environment variables
 -   -   -   [ ] Prompt to set timezone
@@ -31,7 +35,6 @@ _(this is the active to-do list, not specifically in any order)_
 -   -   [ ] Possibly prompt to select which apps should be configured to use a VPN (depending on how we end up handling VPN)
 -   [ ] More app templates
 -   -   [ ] Include at least one VPN option (and adjust other apps to work through VPN)
--   [ ] Include additional configs for letsencrypt container (or PR to their repo for inclusion)
 -   [ ] Documentation
 -   -   [ ] Formally address project goals/mentality
 -   -   [ ] Explain how to get started
@@ -41,7 +44,8 @@ _(this is the active to-do list, not specifically in any order)_
 -   -   [ ] Explain why/how `hostname` is used
 -   -   [ ] Credits
 -   -   [ ] Contribution guidelines
--   -   [ ] License
+-   -   [ ] Issue templates
+-   -   [ ] Pull request template
 -   [ ] Testing
 -   -   -   [ ] Travis
 -   -   -   [ ] Shellcheck
