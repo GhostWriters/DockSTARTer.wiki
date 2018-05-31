@@ -1,3 +1,5 @@
+> NOTICE: ARM support is not yet sorted out. We're working on it!
+
 `sudo apt-get install git`
 
 `sudo git clone https://github.com/GhostWriters/DockSTARTer ~/.docker/DockSTARTer`
