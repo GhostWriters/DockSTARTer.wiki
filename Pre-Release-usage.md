@@ -23,11 +23,11 @@ You need to edit both of those new created files.
 
 `nano ${HOSTNAME}.conf`
 
-The `${HOSTNAME}.conf` file needs to list which apps you want, one app per line. You can comment out the ones you don't want. The example file does not have every app listed (there are more in the apps folder)
+The `${HOSTNAME}.conf` file needs to list which apps you want, one app per line. Uncomment out the ones you would like to install.
 
 `nano .env`
 
-You will need to fill out all the blanks for the relevant apps you'll be using, and pretty much everything up top (except the email server stuff if you don't turn on email notifications with watchtower)
+You will need to fill out all the blanks for the relevant apps you'll be using, and pretty much everything up top (except the EMAIL_ lines in the server section if you don't want to turn on email notifications with watchtower)
 
 The last step is to run
  
