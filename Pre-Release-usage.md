@@ -1,12 +1,11 @@
 > NOTICE: ARM support is not yet sorted out. We're working on it!
 
-`sudo apt-get install git`
-
-`sudo git clone https://github.com/GhostWriters/DockSTARTer ~/.docker/DockSTARTer`
-
-`cd ~/.docker/DockSTARTer`
-
-`sudo bash docker-install.sh`
+```
+sudo apt-get install curl git
+sudo git clone https://github.com/GhostWriters/DockSTARTer ~/.docker
+cd ~/.docker
+sudo bash docker-install.sh
+```
 
 Wait for it to return to a prompt saying you will need to logout and back in for groups to take effect.
 
@@ -14,11 +13,11 @@ Wait for it to return to a prompt saying you will need to logout and back in for
 
 Once rebooted
 
-`cd ~/.docker/DockSTARTer/compose`
-
-`cp .env.example .env`
-
-`cp mypc.conf.example ${HOSTNAME}.conf`
+```
+cd ~/.docker/compose
+cp .env.example .env
+cp mypc.conf.example ${HOSTNAME}.conf
+```
 
 You need to edit both of those new created files.
 
