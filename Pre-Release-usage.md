@@ -7,7 +7,7 @@ cd ~/.docker
 sudo bash docker-install.sh
 ```
 
-Wait for it to return to a prompt saying you will need to logout and back in for groups to take effect.
+Wait for it to return to a prompt saying you will need reboot.
 
 `sudo reboot`
 
