@@ -16,14 +16,14 @@ Once rebooted
 ```
 cd ~/.docker/compose
 cp .env.example .env
-cp mypc.conf.example ${HOSTNAME}.conf
+cp apps.conf.example apps.conf
 ```
 
 You need to edit both of those new created files.
 
-`nano ${HOSTNAME}.conf`
+`nano apps.conf`
 
-The `${HOSTNAME}.conf` file needs to list which apps you want, one app per line. Uncomment out the ones you would like to install.
+The `apps.conf` file needs to list which apps you want, one app per line. Uncomment out the ones you would like to install.
 
 `nano .env`
 
