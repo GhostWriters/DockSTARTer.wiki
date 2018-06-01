@@ -1,4 +1,4 @@
-> NOTICE: ARM support is not yet sorted out. We're working on it!
+> NOTICE: ARM should be working now, please test and let us know via gitter or by opening an issue if it doesn't work for you.
 
 ```
 sudo apt-get install curl git
