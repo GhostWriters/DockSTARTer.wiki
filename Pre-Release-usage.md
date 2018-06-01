@@ -34,3 +34,5 @@ The last step is to run
 `bash generate-yml.sh`
  
 which will start all your containers.
+
+If you make changes to your app selections in your conf file, or any changes to your env file you need to return `bash generate-yml.sh` which will rebuild only the affected containers.
