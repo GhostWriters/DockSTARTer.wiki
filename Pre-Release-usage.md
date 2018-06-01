@@ -2,7 +2,7 @@
 
 ```
 sudo apt-get install curl git
-sudo git clone https://github.com/GhostWriters/DockSTARTer ~/.docker
+git clone https://github.com/GhostWriters/DockSTARTer ~/.docker
 cd ~/.docker
 sudo bash docker-install.sh
 ```
@@ -21,11 +21,11 @@ cp mypc.conf.example ${HOSTNAME}.conf
 
 You need to edit both of those new created files.
 
-`sudo nano ${HOSTNAME}.conf`
+`nano ${HOSTNAME}.conf`
 
 The `${HOSTNAME}.conf` file needs to list which apps you want, one app per line. You can comment out the ones you don't want. The example file does not have every app listed (there are more in the apps folder)
 
-`sudo nano .env`
+`nano .env`
 
 You will need to fill out all the blanks for the relevant apps you'll be using, and pretty much everything up top (except the email server stuff if you don't turn on email notifications with watchtower)
 
