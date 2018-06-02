@@ -1,3 +1,5 @@
+> As of 6/1/2018 these instructions are for use with the pre-release of DockSTARTer.
+
 > NOTICE: ARM should be working now, please test and let us know via gitter or by opening an issue if it doesn't work for you.
 
 ```
