@@ -20,6 +20,10 @@ _(these are done, will be considered part of 1.0 on release)_
 -   -   -   [x] Travis
 -   -   -   [x] Shellcheck
 -   -   -   [x] Bashate
+-   [x] Documentation
+-   -   [x] Formally address project goals
+-   -   [x] Explain how to get started (pre-release usage is described)
+-   -   [x] Issue templates
 
 ## 1.0
 
@@ -40,14 +44,10 @@ _(this is the active to-do list, not specifically in any order)_
 -   [ ] More app templates
 -   -   [ ] Include at least one VPN option (and adjust other apps to work through VPN)
 -   [ ] Documentation
--   -   [ ] Formally address project goals/mentality
--   -   [ ] Explain how to get started
--   -   [ ] Explain how to change app selections after setup
--   -   [ ] Explain how to change environment variables after setup
--   -   [ ] Explain how to make adjustments to all files manually without using the menus
+-   -   [ ] Explain basic usage (wait until menus are ready)
+-   -   [ ] Explain overrides
 -   -   [ ] Credits
 -   -   [ ] Contribution guidelines
--   -   [ ] Issue templates
 -   -   [ ] Pull request template
 
 ## 1.1
