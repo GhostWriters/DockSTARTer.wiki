@@ -24,6 +24,7 @@ _(these are done, will be considered part of 1.0 on release)_
 -   -   [x] Formally address project goals
 -   -   [x] Explain how to get started (pre-release usage is described)
 -   -   [x] Issue templates
+-   -   [x] Credits
 
 ## 1.0
 
@@ -41,12 +42,13 @@ _(this is the active to-do list, not specifically in any order)_
 -   -   -   [ ] Prompt to run `docker-compose up -d` (making it optional)
 -   -   [ ] Prompt to enable/disable reverse proxy per app in letsencrypt config
 -   -   [ ] Possibly prompt to select which apps should be configured to use a VPN (depending on how we end up handling VPN)
+-   [ ] Allow switching network mode in any container (handle host or bridge in separate files)
+-   [ ] Allow command line switch arguments to be passed to yml generator to handle modified like switching networks
 -   [ ] More app templates
 -   -   [ ] Include at least one VPN option (and adjust other apps to work through VPN)
 -   [ ] Documentation
 -   -   [ ] Explain basic usage (wait until menus are ready)
 -   -   [ ] Explain overrides
--   -   [ ] Credits
 -   -   [ ] Contribution guidelines
 -   -   [ ] Pull request template
 
