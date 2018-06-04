@@ -44,6 +44,7 @@ _(this is the active to-do list, not specifically in any order)_
 -   -   [ ] Possibly prompt to select which apps should be configured to use a VPN (depending on how we end up handling VPN)
 -   [ ] Allow switching network mode in any container (handle host or bridge in separate files)
 -   [ ] Allow command line switch arguments to be passed to yml generator to handle modified like switching networks
+-   [ ] Use `.env` instead of `apps.conf` for app selection
 -   [ ] More app templates
 -   -   [ ] Include at least one VPN option (and adjust other apps to work through VPN)
 -   [ ] Documentation
