@@ -17,9 +17,9 @@ _(these are done, will be considered part of 1.0 on release)_
 -   -   [x] License
 -   [x] Handle multiple architectures (ARM still needs work due to yq dependency)
 -   [x] Testing
--   -   -   [x] Travis
--   -   -   [x] Shellcheck
--   -   -   [x] Bashate
+-   -   [x] Travis
+-   -   [x] Shellcheck
+-   -   [x] Bashate
 -   [x] Documentation
 -   -   [x] Formally address project goals
 -   -   [x] Explain how to get started (pre-release usage is described)
@@ -45,6 +45,8 @@ _(this is the active to-do list, not specifically in any order)_
 -   [ ] Allow switching network mode in any container (handle host or bridge in separate files)
 -   [ ] Allow command line switch arguments to be passed to yml generator to handle modified like switching networks
 -   [ ] Use `.env` instead of `apps.conf` for app selection
+-   [ ] Testing
+-   -   [ ] Automate testing the functionality of the scripts (not just the syntax validity)
 -   [ ] More app templates
 -   -   [ ] Include at least one VPN option (and adjust other apps to work through VPN)
 -   [ ] Documentation
