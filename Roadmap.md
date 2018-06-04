@@ -45,6 +45,7 @@ _(this is the active to-do list, not specifically in any order)_
 -   [ ] Allow switching network mode in any container (handle host or bridge in separate files)
 -   [ ] Allow command line switch arguments to be passed to yml generator to handle modified like switching networks
 -   [ ] Use `.env` instead of `apps.conf` for app selection
+-   [ ] Generator should offer to create `.env` file from example file if it doesn't exist (and should then exit displaying a message asking the user to modify the file before running again) p.s. the menu script should do the same thing but instead of existing it should offer to modify the values as usual
 -   [ ] Testing
 -   -   [ ] Automate testing the functionality of the scripts (not just the syntax validity)
 -   [ ] More app templates
