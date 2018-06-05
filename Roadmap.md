@@ -16,6 +16,8 @@ _(these are done, will be considered part of 1.0 on release)_
 -   [x] Documentation
 -   -   [x] License
 -   [x] Handle multiple architectures (ARM still needs work due to yq dependency)
+-   [x] Allow switching network mode in any container (handle host or bridge in separate files)
+-   [x] Use `.env` instead of `apps.conf` for app selection
 -   [x] Testing
 -   -   [x] Travis
 -   -   [x] Shellcheck
@@ -42,9 +44,6 @@ _(this is the active to-do list, not specifically in any order)_
 -   -   -   [ ] Prompt to run `docker-compose up -d` (making it optional)
 -   -   [ ] Prompt to enable/disable reverse proxy per app in letsencrypt config
 -   -   [ ] Possibly prompt to select which apps should be configured to use a VPN (depending on how we end up handling VPN)
--   [ ] Allow switching network mode in any container (handle host or bridge in separate files)
--   [ ] Allow command line switch arguments to be passed to yml generator to handle modified like switching networks
--   [ ] Use `.env` instead of `apps.conf` for app selection
 -   [ ] Generator should offer to create `.env` file from example file if it doesn't exist (and should then exit displaying a message asking the user to modify the file before running again) p.s. the menu script should do the same thing but instead of existing it should offer to modify the values as usual
 -   [ ] Testing
 -   -   [ ] Automate testing the functionality of the scripts (not just the syntax validity)
