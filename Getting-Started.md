@@ -18,18 +18,13 @@ Once rebooted
 ```
 cd ~/.docker/compose
 cp .env.example .env
-cp apps.conf.example apps.conf
 ```
 
-You need to edit both of those new created files.
-
-`nano apps.conf`
-
-The `apps.conf` file needs to list which apps you want, one app per line. Uncomment out the ones you would like to install.
+You need to edit the new file.
 
 `nano .env`
 
-You will need to fill out all the blanks for the relevant apps you'll be using, and pretty much everything up top (except the EMAIL_ lines in the server section if you don't want to turn on email notifications with watchtower)
+You will need to fill out all the blanks for the relevant apps you'll be using, and pretty much everything in the Universal section (the EMAIL_SERVER_ lines are currently only used if you enable notifications from Watchtower)
 
 The last step is to run
  
@@ -37,11 +32,13 @@ The last step is to run
  
 which will start all your containers.
 
-If you make changes to your app selections in your conf file, or any changes to your env file you need to return `bash generate-yml.sh` which will rebuild only the affected containers.
+If you make any changes to your env file you need to return `bash generate-yml.sh` which will rebuild only the affected containers.
 
-To update DockSTARTER
+To update DockSTARTer
 ```
 cd ~/.docker
 git pull
 sudo bash docker-install.sh
 ```
+
+Special Note: If you were using DockSTARTer before 6/5/2018 you will need to view the new `.env.example` file and make sure your `.env` file has all the new lines (easiest thing is probably to copy your changes into the new example and overwrite your original `.env` file).
