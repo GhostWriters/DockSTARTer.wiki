@@ -17,7 +17,7 @@
 |[Ombi](https://ombi.io/)|Ombi is a self-hosted web application that automatically gives your shared Plex or Emby users the ability to request content by themselves! Ombi can be linked to multiple TV Show and Movie DVR tools to create a seamless end-to-end experience for your users.|:heavy_check_mark:|:x:|:heavy_check_mark:|
 |[Organizr](https://github.com/causefx/Organizr)|HTPC/Homelab Services Organizer - Written in PHP|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Plex](https://www.plex.tv)|A media server that allows you to aggregate all your personal media and access it anywhere you go|:heavy_check_mark:|:x:|:x:|
-|[PlexRequests](plexrequests.8bits.ca)||:heavy_check_mark:|:x:|:x:|
+|[PlexRequests](plexrequests.8bits.ca)|Simple automated way for users to request new content for Plex|:heavy_check_mark:|:x:|:x:|
 |[Portainer](https://portainer.io)|Lightweight management ui which allows you to easily manage your docker hosts|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Radarr](https://radarr.video/)|Radarr is an independent fork of Sonarr reworked for automatically downloading movies via Usenet and BitTorrent.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[ruTorrent](https://github.com/Novik/ruTorrent)|Popular rtorrent client with a webui for ease of use.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
