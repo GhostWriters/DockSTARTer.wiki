@@ -1,4 +1,4 @@
-|Application|Description|x86|aarch|armhf|
+|Application|Description|x86|aarch64|armhf|
 |-|:-:|:-:|:-:|:-:|
 |[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents|:white_check_mark:|:white_check_mark:|:white_check_mark:|
 |Deluge||:white_check_mark:|:white_check_mark:|:white_check_mark:|
