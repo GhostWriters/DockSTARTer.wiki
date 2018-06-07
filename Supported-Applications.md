@@ -1,5 +1,5 @@
-| Application   | Description   | x86           | aarch | armhf |
-| ------------- |:-------------:|:-------------:| -----:| -----:|
+|Application|Description|x86|aarch|armhf|
+|-|:-:|:-:|:-:|:-:|
 |[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents|:white_check_mark:|:white_check_mark:|:white_check_mark:|
 |Deluge||:white_check_mark:|:white_check_mark:|:white_check_mark:|
 |[DuckDNS](https://www.duckdns.org)|Free service which will point a DNS (sub domains of duckdns.org) to an IP of your choice.|:white_check_mark:|:white_check_mark:|:white_check_mark:|
