@@ -1,31 +1,31 @@
 |Application|Description|x86|aarch64|armhf|
 |-|:-:|:-:|:-:|:-:|
-|[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Deluge||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[DuckDNS](https://www.duckdns.org)|Free service which will point a DNS (sub domains of duckdns.org) to an IP of your choice.|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Duplicati](https://www.duplicati.com)|Store backups online with strong encryption. Works with FTP, SSH, WebDAV, OneDrive, Amazon S3, Google Drive and many others|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Emby](https://emby.media)|A media server designed to organize, play, and stream audio and video to a variety of devices|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Headphones||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Hydra2||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Jackett||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Lazylibrarian||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Letsencrypt](https://letsencrypt.org)|A free, automated, and open Certificate Authority|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Lidarr||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Monitorr||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Muximux||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|NZBGet||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Ombi||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Organizr||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Plex](https://www.plex.tv)|A media server that allows you to aggregate all your personal media and access it anywhere you go|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[PlexRequests](plexrequests.8bits.ca)||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Portainer](https://portainer.io)|Lightweight management ui which allows you to easily manage your docker hosts|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Radarr||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|ruTorrent||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|SABnzbd||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|SickRage||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Sonarr||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Syncthing](https://syncthing.net)|Peer-to-peer file synchronization application that can sync files between devices on a local network, or between remote devices over the Internet.|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Tautulli||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|Transmission||:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Unifi](https://unifi-sdn.ubnt.com/#unifi)|The UniFi® Controller software is a powerful, enterprise wireless software engine ideal for high-density client deployments requiring low latency and high uptime performance|:white_check_mark:|:white_check_mark:|:white_check_mark:|
-|[Watchtower](https://github.com/v2tec/watchtower)|A process for watching your Docker containers and automatically restarting them whenever their base image is refreshed|:white_check_mark:|:white_check_mark:|:white_check_mark:|
+|[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Deluge](https://deluge-torrent.org/)|Deluge is a lightweight, Free Software, cross-platform BitTorrent client. Full Encryption. WebUI.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[DuckDNS](https://www.duckdns.org)|Free service which will point a DNS (sub domains of duckdns.org) to an IP of your choice.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Duplicati](https://www.duplicati.com)|Store backups online with strong encryption. Works with FTP, SSH, WebDAV, OneDrive, Amazon S3, Google Drive and many others|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Emby](https://emby.media)|A media server designed to organize, play, and stream audio and video to a variety of devices|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Headphones](https://github.com/rembo10/headphones)|Headphones is an automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Hydra2](https://github.com/theotherp/nzbhydra2)|NZBHydra 2 is a meta search for NZB indexers. It provides easy access to a number of raw and newznab based indexers. You can search all your indexers from one place and use it as an indexer source for tools like Sonarr, Radarr or CouchPotato.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Jackett](https://github.com/Jackett/Jackett)|Jackett works as a proxy server: it translates queries from apps (Sonarr, Radarr, SickRage, CouchPotato, Mylar, DuckieTV, etc) into tracker-site-specific http queries, parses the html response, then sends results back to the requesting software. This allows for getting recent uploads (like RSS) and performing searches. Jackett is a single repository of maintained indexer scraping & translation logic - removing the burden from other apps.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Lazylibrarian](https://github.com/DobyTang/LazyLibrarian)|LazyLibrarian is a program to follow authors and grab metadata for all your digital reading needs. It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Letsencrypt](https://letsencrypt.org)|This container sets up an Nginx webserver and reverse proxy with php support and a built-in letsencrypt client that automates free SSL server certificate generation and renewal processes. It also contains fail2ban for intrusion prevention.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Lidarr](https://lidarr.audio/)|Lidarr is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Monitorr](https://github.com/monitorr/Monitorr)|Monitorr is a webfront to live display the status of any webapp or service|:heavy_check_mark:|:x:|:x:|
+|[Muximux](https://github.com/mescon/Muximux)|This is a lightweight portal to view & manage your HTPC apps without having to run anything more than a PHP enabled webserver. With Muximux you don't need to keep multiple tabs open, or bookmark the URL to all of your apps.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[NZBGet](https://nzbget.net/)|NZBGet is a usenet downloader, written in C++ and designed with performance in mind to achieve maximum download speed by using very little system resources.|:heavy_check_mark:|:x:|:heavy_check_mark:|
+|[Ombi](https://ombi.io/)|Ombi is a self-hosted web application that automatically gives your shared Plex or Emby users the ability to request content by themselves! Ombi can be linked to multiple TV Show and Movie DVR tools to create a seamless end-to-end experience for your users.|:heavy_check_mark:|:x:|:heavy_check_mark:|
+|[Organizr](https://github.com/causefx/Organizr)|HTPC/Homelab Services Organizer - Written in PHP|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Plex](https://www.plex.tv)|A media server that allows you to aggregate all your personal media and access it anywhere you go|:heavy_check_mark:|:x:|:x:|
+|[PlexRequests](plexrequests.8bits.ca)||:heavy_check_mark:|:x:|:x:|
+|[Portainer](https://portainer.io)|Lightweight management ui which allows you to easily manage your docker hosts|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Radarr](https://radarr.video/)|Radarr is an independent fork of Sonarr reworked for automatically downloading movies via Usenet and BitTorrent.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[ruTorrent](https://github.com/Novik/ruTorrent)|Popular rtorrent client with a webui for ease of use.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[SABnzbd](https://sabnzbd.org/)|SABnzbd is a program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[SickRage](https://sickrage.github.io/)|SickRage is an automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic: automatic torrent/nzb searching, downloading, and processing at the qualities you want.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Sonarr](https://sonarr.tv/)|Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Syncthing](https://syncthing.net)|Peer-to-peer file synchronization application that can sync files between devices on a local network, or between remote devices over the Internet.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Tautulli](http://tautulli.com/)|Tautulli is a 3rd party application that you can run alongside your Plex Media Server to monitor activity and track various statistics. Most importantly, these statistics include what has been watched, who watched it, when and where they watched it, and how it was watched. All statistics are presented in a nice and clean interface with many tables and graphs, which makes it easy to brag about your server to everyone else.|:heavy_check_mark:|:x:|:heavy_check_mark:|
+|[Transmission](https://transmissionbt.com/)|Transmission is a cross-platform BitTorrent client that is designed for easy, powerful use.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Unifi](https://unifi-sdn.ubnt.com/#unifi)|The UniFi® Controller software is a powerful, enterprise wireless software engine ideal for high-density client deployments requiring low latency and high uptime performance|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Watchtower](https://github.com/v2tec/watchtower)|A process for watching your Docker containers and automatically restarting them whenever their base image is refreshed|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
