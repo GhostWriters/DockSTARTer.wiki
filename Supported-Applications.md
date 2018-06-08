@@ -1,3 +1,5 @@
+NOTICE: We will do our best to keep this list up to date, but the most accurate information can be found here https://github.com/GhostWriters/DockSTARTer/tree/master/compose/.apps
+
 |Application|Description|x86|aarch64|armhf|
 |-|:-:|:-:|:-:|:-:|
 |[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
