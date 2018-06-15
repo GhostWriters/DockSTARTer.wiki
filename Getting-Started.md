@@ -1,44 +1,59 @@
 > As of 6/1/2018 these instructions are for use with the pre-release of DockSTARTer.
-
-> NOTICE: ARM should be working now, please test and let us know via gitter or by opening an issue if it doesn't work for you.
-
+### Clone the repo
 ```
-sudo apt-get install curl git
+sudo apt-get install git
 git clone https://github.com/GhostWriters/DockSTARTer ~/.docker
+```
+This downloads DockSTARTer to your machine.
+### Run the docker install script
+```
 cd ~/.docker
 sudo bash docker-install.sh
 ```
+This script does the following:
+- Update your system using `apt-get`
+- Install `curl`, `git`, and `grep` (git should already be installed if you started at the top of this guide, but it's here just in case)
+- Install [yq](https://github.com/mikefarah/yq) - by downloading the binary from source and installing it locally, used for piecing together YAML files
+- Install [docker](https://github.com/docker/docker-install) - by downloading via the official docker-install script, used to run containers
+- Install [docker machine completion](https://docs.docker.com/machine/completion/) - by downloading the binary from source and installing it locally, provides tab completion for docker in bash shell (just a nice extra to have)
+- Install [docker-compose](https://docs.docker.com/compose/install/) OR [arm-compose](https://github.com/javabean/arm-compose) - by downloading the binary from source and installing it locally, allows configuring of containers to be run together instead of individually running each one
+- Install [docker compose completion](https://docs.docker.com/compose/completion/) - by downloading the binary from source and installing it locally, provides tab completion for docker-compose in bash shell (just a nice extra to have)
 
-Wait for it to return to a prompt saying you will need reboot.
+When the script finishes it will prompt you to reboot.
 
 `sudo reboot`
 
-Once rebooted
-
+### Setup your environment
 ```
 cd ~/.docker/compose
 cp .env.example .env
 ```
+Edit the file using something like `nano .env` (ctrl+x will prompt to save and exit the nano editor)
 
-You need to edit the new file.
+You will need to fill out all of the **Universal** section at the top except the `EMAIL_SERVER_` variables. You can find your PUID by running `id -u ${USER}`. You can find your PGID by running `id -g ${USER}`. You should make sure your system timezone is set correctly, and then also supply your timezone in the `TZ` variable (see [List of tz database time zones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)).
 
-`nano .env`
+Navigate through the file and locate the `APPNAME_ENABLED` variables for the apps you wish to use and change their values from `false` to `true`. You may also need to fill in or adjust any other variables prefixed with the `APPNAME_` that you're enabling.
 
-You will need to fill out all the blanks for the relevant apps you'll be using, and pretty much everything in the Universal section (the EMAIL_SERVER_ lines are currently only used if you enable notifications from Watchtower)
-
-The last step is to run
+### Run the generator
  
-`bash generate-yml.sh`
- 
-which will start all your containers.
+```
+cd ~/.docker/compose
+bash generate-yml.sh
+```
+This script does not install anything to your system, but creates a file `~/.docker/compose/docker-compose.yml` based on the variables you configured in your `.env` file. The generator script will prompt to run your selected containers after creating the file. If you choose not to run at this time you may run the containers later by running
+```
+cd ~/.docker/compose
+docker-compose up -d
+```
+This will start all of the containers configured in your `docker-compose.yml` file (which was created by the generator using your selections from `.env`).
 
-If you make any changes to your env file you need to return `bash generate-yml.sh` which will rebuild only the affected containers.
+We encourage you to have a look at the generated `docker-compose.yml` file, however if you wish to make changes please consider using overrides (documentation coming soon).
 
-To update DockSTARTer
+If you make any changes to your `.env` file (such as changing a port or enabling a new app) you need to rerun the generator which will rebuild only the affected containers.
+
+### To update DockSTARTer
 ```
 cd ~/.docker
 git pull
 sudo bash docker-install.sh
 ```
-
-Special Note: If you were using DockSTARTer before 6/5/2018 you will need to view the new `.env.example` file and make sure your `.env` file has all the new lines (easiest thing is probably to copy your changes into the new example and overwrite your original `.env` file).
