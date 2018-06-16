@@ -43,6 +43,7 @@ services:
       - ${MEDIADIR_TV}:/media
       - ${MEDIADIR_TV}:/tv
 ```
+Notice that some values are overwritten while others are combined.
 
 ***
 
