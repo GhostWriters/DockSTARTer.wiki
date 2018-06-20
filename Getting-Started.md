@@ -7,8 +7,7 @@ git clone https://github.com/GhostWriters/DockSTARTer ~/.docker
 This downloads DockSTARTer to your machine.
 ### Run the docker install script
 ```
-cd ~/.docker
-sudo bash docker-install.sh
+sudo bash ~/.docker/main.sh -i
 ```
 This script does the following:
 - Update your system using `apt-get`
@@ -37,8 +36,7 @@ Navigate through the file and locate the `APPNAME_ENABLED` variables for the app
 ### Run the generator
  
 ```
-cd ~/.docker/compose
-bash generate-yml.sh
+bash ~/.docker/main.sh -g
 ```
 This script does not install anything to your system, but creates a file `~/.docker/compose/docker-compose.yml` based on the variables you configured in your `.env` file. The generator script will prompt to run your selected containers after creating the file. If you choose not to run at this time you may run the containers later by running
 ```
@@ -55,5 +53,5 @@ If you make any changes to your `.env` file (such as changing a port or enabling
 ```
 cd ~/.docker
 git pull
-sudo bash docker-install.sh
+sudo bash ~/.docker/main.sh -i
 ```
