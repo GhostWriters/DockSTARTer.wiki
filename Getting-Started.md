@@ -53,5 +53,5 @@ If you make any changes to your `.env` file (such as changing a port or enabling
 ```
 cd ~/.docker
 git pull
-sudo bash ~/.docker/main.sh -i
 ```
+Then you may want to run `sudo bash ~/.docker/main.sh -i` or edit your `.env` file (per the instructions above) and run `bash ~/.docker/main.sh -g`
