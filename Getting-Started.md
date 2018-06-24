@@ -36,12 +36,12 @@ Navigate through the file and locate the `APPNAME_ENABLED` variables for the app
 ### Run the generator
  
 ```
-bash ~/.docker/main.sh -g
+sudo bash ~/.docker/main.sh -g
 ```
 This script does not install anything to your system, but creates a file `~/.docker/compose/docker-compose.yml` based on the variables you configured in your `.env` file. The generator script will prompt to run your selected containers after creating the file. If you choose not to run at this time you may run the containers later by running
 ```
 cd ~/.docker/compose
-docker-compose up -d
+sudo docker-compose up -d
 ```
 This will start all of the containers configured in your `docker-compose.yml` file (which was created by the generator using your selections from `.env`).
 
@@ -54,4 +54,4 @@ If you make any changes to your `.env` file (such as changing a port or enabling
 cd ~/.docker
 git pull
 ```
-Then you may want to run `sudo bash ~/.docker/main.sh -i` or edit your `.env` file (per the instructions above) and run `bash ~/.docker/main.sh -g`
+Then you may want to run `sudo bash ~/.docker/main.sh -i` or edit your `.env` file (per the instructions above) and run `sudo bash ~/.docker/main.sh -g`
