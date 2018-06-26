@@ -61,11 +61,13 @@ Then you may want to run `sudo bash ~/.docker/main.sh -i` or edit your `.env` fi
 ### Container Communication after 6/20/2018
 
 If you started using DockSTARTer before 6/20/2018 you likely have some settings in your `~/.docker/compose/.env` that need to be updated to allow containers to communicate properly with each other.
+
 To check, run
 ```
 grep '_NETWORK_MODE=bridge' ~/.docker/compose/.env
 ```
 If you are returned to a prompt to enter another command and no output was shown then you're good to go.
+
 If you saw a bunch of lines like
 ```
 ...
@@ -75,10 +77,16 @@ DUPLICATI_NETWORK_MODE=bridge
 EMBY_NETWORK_MODE=bridge
 ...
 ```
-Then you will need to run the following command to fix the settings:
+Then you will need to adjust your `.env` file to fix the issue.
+
+Start by updating DockSTARTer with the instructions above
+
+Then run the following command:
 ```
 sed -i 's/_NETWORK_MODE=bridge/_NETWORK_MODE=/' ~/.docker/compose/.env
 ```
 This will change the `_NETWORK_MODE` from `bridge` to a blank value for each app that was set to `bridge` (apps with a different setting will be left as is).
 
 After completing this, please rerun the generator `sudo bash ~/.docker/main.sh -g`
+
+This should allow your containers to communicate with each other by name.
