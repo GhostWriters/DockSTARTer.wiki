@@ -1,0 +1,74 @@
+# FAQ / Frequently Asked Questions
+
+## What Is DockSTARTer ?
+DockSTARTer is a program that starts a bunch of different containers within a common framework to make it easy to install all your favorite apps and tools. If you 
+
+## VPNs
+At the moment VPN is only available where we have found a easily configured container that runs as its own self contained unit. TransmissionVPN, SabNzbDVPN, DelugeVPN & rTorrentVPN are currently available in the VPN branch but please beware that whilst the whole project is in pre-release, some branches are more beta than others.
+
+### Using a VPN for Everything ?
+In my humble opinion, and I am not the author of this software, but at this stage I recommend installing OpenVPN as you normally would ( in /etc/openvpn etc etc) and then having the Docker service started and stopped by the up / down scripts.
+
+You can disable auto starting of the containers by disabling the docker service. On Ubuntu, I used 
+
+`sudo systemctl disable docker`
+
+My vpnup.sh consists of
+
+`#!/bin/bash`
+
+& one of the two following lines
+
+`systemctl start docker`
+
+`/etc/init.d/docker start`
+
+and Down - 
+
+`#!/bin/bash`
+
+`systemctl stop docker`
+
+or
+
+`/etc/init.d/docker stop`
+
+## System Requirements
+### Supported Operating Systems
+Linux! I'm running it on Ubuntu Server 18.04 LTS. We assume it will work on most flavors of Linux that are reasonably recent but especially anything Ubuntu or Debian related.
+### Supported Hardware
+Anything Ubuntu runs on? Two gigs of RAM is nicer than one?
+### Windows Support?
+Have you considered a Virtual Machine? Windows 8.1 has VM support built in. This has some benefits over running the same programs on windows, it allows you to essentially "sandbox" all your apps and best of all, you'll have a reason to still be here!
+
+[Read this guide here](http://www.dereferer.org/?https://www.windowscentral.com/how-run-linux-distros-windows-10-using-hyper-v) to get up and running with Linux essentially running as a app within Windows. Just remember to get the server ISO, Linux is generally pretty lean but an idle fresh install of Ubuntu (server) uses less than 200mb of memory and about 5gb minimum storage.
+
+## WatchTower and Portainer: I didn't select them but they installed anyway?
+They are installed by default and the below blurbs from their official documentation should explain why but you can disable either or both of them if you want. 
+
+[Watchtower](https://hub.docker.com/r/v2tec/watchtower/) is an application that will monitor your running Docker containers and watch for changes to the images that those containers were originally started from. If watchtower detects that an image has changed, it will automatically restart the container using the new image.
+
+[Portainer](https://hub.docker.com/r/portainer/portainer/) allows you to manage your Docker stacks, containers, images, volumes, networks and more ! It is compatible with the standalone Docker engine and with Docker Swarm.
+
+In short, Watchtower keeps your Container up to date (at 4am) and Portainer gives you WebGUI for starting and stopping Containers. Have a look, at `www.appropriateaddress.com:9000` .
+
+## Reported Issues (incomplete :( )
+### "chmod: cannot access '/usr/local/bin/docker-compose': No such file or directory"
+A user of [HypriotOS](https://blog.hypriot.com/about/#hypriotos:6083a88ee3411b0d17ce02d738f69d47) on a Armv7 system reported the above error. Hypriot has Docker pre-installed and the standard install script doesn't work.
+
+The immediate fix is the following 
+
+`sudo apt-get remove docker-compose`
+
+`sudo apt-get install python-pip`
+
+`sudo pip install docker-compose`
+
+After that try the generator again
+
+`cd ~/.docker/compose`
+
+`sudo bash ~/.docker/main.sh -g`
+
+And then launch with fingers crossed. 
+`sudo docker-compose up -d`
