@@ -1,7 +1,7 @@
 # FAQ / Frequently Asked Questions
 
 ## What Is DockSTARTer ?
-DockSTARTer is a program that starts a bunch of different containers within a common framework to make it easy to install all your favorite apps and tools. If you 
+DockSTARTer is a program that starts a bunch of different containers within a common framework to make it easy to install all your favorite apps and tools.
 
 ## VPNs
 At the moment VPN is only available where we have found a easily configured container that runs as its own self contained unit. TransmissionVPN, SabNzbDVPN, DelugeVPN & rTorrentVPN are currently available in the VPN branch but please beware that whilst the whole project is in pre-release, some branches are more beta than others.
@@ -70,5 +70,6 @@ After that try the generator again
 
 `sudo bash ~/.docker/main.sh -g`
 
-And then launch with fingers crossed. 
+And then launch with fingers crossed.
+
 `sudo docker-compose up -d`
