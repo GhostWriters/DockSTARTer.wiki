@@ -9,15 +9,27 @@ At the moment VPN is only available where we have found a easily configured cont
 ### Using a VPN for Everything ?
 In my humble opinion, and I am not the author of this software, but at this stage I recommend installing OpenVPN as you normally would ( in /etc/openvpn etc etc) and then having the Docker service started and stopped by the up / down scripts.
 
-My VPN up / down scripts consists of 
+You can disable auto starting of the containers by disabling the docker service. On Ubuntu, I used 
+
+`sudo systemctl disable docker`
+
+My vpnup.sh consists of
 
 `#!/bin/bash`
+
+& one of the two following lines
+
+`systemctl start docker`
 
 `/etc/init.d/docker start`
 
 and Down - 
 
 `#!/bin/bash`
+
+`systemctl stop docker`
+
+or
 
 `/etc/init.d/docker stop`
 
