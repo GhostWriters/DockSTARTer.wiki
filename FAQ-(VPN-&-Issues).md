@@ -46,11 +46,11 @@ Have you considered a Virtual Machine? Windows 8.1 has VM support built in. This
 ## WatchTower and Portainer: I didn't select them but they installed anyway?
 They are installed by default and the below blurbs from their official documentation should explain why but you can disable either or both of them if you want. 
 
-[Watchtower](https://hub.docker.com/r/v2tec/watchtower/) is an application that will monitor your running Docker containers and watch for changes to the images that those containers were originally started from. If watchtower detects that an image has changed, it will automatically restart the container using the new image.
+> [Watchtower](https://hub.docker.com/r/v2tec/watchtower/) is an application that will monitor your running Docker containers and watch for changes to the images that those containers were originally started from. If watchtower detects that an image has changed, it will automatically restart the container using the new image.
 
-[Portainer](https://hub.docker.com/r/portainer/portainer/) allows you to manage your Docker stacks, containers, images, volumes, networks and more ! It is compatible with the standalone Docker engine and with Docker Swarm.
+> [Portainer](https://hub.docker.com/r/portainer/portainer/) allows you to manage your Docker stacks, containers, images, volumes, networks and more! It is compatible with the standalone Docker engine and with Docker Swarm.
 
-In short, Watchtower keeps your Container up to date (at 4am) and Portainer gives you WebGUI for starting and stopping Containers. Have a look, at `www.appropriateaddress.com:9000` .
+In short, Watchtower keeps your Containers up to date (at 4am) and Portainer gives you a WebGUI for starting and stopping Containers. Have a look, at `www.appropriateaddress.com:9000` .
 
 ## Reported Issues (incomplete :( )
 ### "chmod: cannot access '/usr/local/bin/docker-compose': No such file or directory"
