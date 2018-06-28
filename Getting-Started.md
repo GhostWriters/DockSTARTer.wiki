@@ -33,6 +33,9 @@ You will need to fill out all of the **Universal** section at the top except the
 
 Navigate through the file and locate the `APPNAME_ENABLED` variables for the apps you wish to use and change their values from `false` to `true`. You may also need to fill in or adjust any other variables prefixed with the `APPNAME_` that you're enabling.
 
+* Please note, Portainer and WatchTower are enabled by default. [Portainer](https://hub.docker.com/r/portainer/portainer/) provides a snazzy management interface at `your.ip.address:9000` and [Watchtower](https://hub.docker.com/r/v2tec/watchtower/) checks for updates to the Containers you are using, __NOT__ DockSTARTer itself.
+See [here](https://github.com/GhostWriters/DockSTARTer/wiki/FAQ-(VPN-&-Issues)#watchtower-and-portainer-i-didnt-select-them-but-they-installed-anyway) for a (little) more or you can disable them if you wish.
+
 ### Run the generator
  
 ```
