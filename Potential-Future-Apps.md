@@ -9,6 +9,7 @@
 | medusa | https://hub.docker.com/r/linuxserver/medusa/ |
 | mylar | https://hub.docker.com/r/linuxserver/mylar/ |
 | netdata | https://hub.docker.com/r/titpetric/netdata/ |
+| openvpn-server | Undecided, maybe https://github.com/kylemanna/docker-openvpn |
 | phpsysinfo | Undecided |
 | pyload | Undecided |
 | qbittorrent | https://hub.docker.com/r/linuxserver/qbittorrent/ |
