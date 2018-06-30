@@ -17,15 +17,15 @@ My vpnup.sh consists of
 
 `#!/bin/bash`
 
-& one of the two following lines
-
-`systemctl start docker`
-
-`/etc/init.d/docker start`
-
+& ONE of the following two lines
+```
+systemctl start docker
+/etc/init.d/docker start
+```
 and Down - 
-
 `#!/bin/bash`
+
+followed by
 
 `systemctl stop docker`
 
@@ -35,7 +35,7 @@ or
 
 ## System Requirements
 ### Supported Operating Systems
-The team is currently developing with support for Linux systems that support APT in mind, and are generally hardware agnostic. We imagine DockSTARTer will behave nicely on any of the systems mentioned in the "support map" section near the top, [here](https://get.docker.com/). Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
+The team is currently developing with support for Linux systems that support APT, and are generally hardware agnostic. We imagine DockSTARTer will behave nicely on any of the systems mentioned in the "support map" section near the top, [here](https://get.docker.com/). Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
 
 A user reported issues installing on HypriotOS, a debian based distro for arm devices that has Docker included. It's installation of Docker was non standard and did not play nice. It was resolved [here](https://github.com/GhostWriters/DockSTARTer/wiki/FAQ-(VPN-&-Issues)#chmod-cannot-access-usrlocalbindocker-compose-no-such-file-or-directory) but personally I would recommend using a more vanilla distro.
  
@@ -60,19 +60,16 @@ In short, Watchtower keeps your Containers up to date (at 4am) and Portainer giv
 A user of [HypriotOS](https://blog.hypriot.com/about/#hypriotos:6083a88ee3411b0d17ce02d738f69d47) on a Armv7 system reported the above error. Hypriot has Docker pre-installed and the standard install script doesn't work.
 
 The immediate fix is the following 
-
-`sudo apt-get remove docker-compose`
-
-`sudo apt-get install python-pip`
-
-`sudo pip install docker-compose`
-
+```
+sudo apt-get remove docker-compose
+sudo apt-get install python-pip
+sudo pip install docker-compose
+```
 After that try the generator again
-
-`cd ~/.docker/compose`
-
-`sudo bash ~/.docker/main.sh -g`
-
+```
+cd ~/.docker/compose
+sudo bash ~/.docker/main.sh -g
+```
 And then launch with fingers crossed.
 
 `sudo docker-compose up -d`
