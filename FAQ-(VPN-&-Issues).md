@@ -33,6 +33,14 @@ or
 
 `/etc/init.d/docker stop`
 
+
+* If you make changes to the `.env`ironment file, you will need to run the generator again. If you stop the OpenVPN service, thereby stopping Docker, the generation might not work. Start your OpenVPN service and run the generation again if it didn't work.
+```
+cd ~/.docker/compose
+sudo bash ~/.docker/main.sh -g
+
+```
+
 ## System Requirements
 ### Supported Operating Systems
 The team is currently developing with support for Linux systems that support APT, and are generally hardware agnostic. We imagine DockSTARTer will behave nicely on any of the systems mentioned in the "support map" section near the top, [here](https://get.docker.com/). Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
