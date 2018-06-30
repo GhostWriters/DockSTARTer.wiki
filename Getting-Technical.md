@@ -29,12 +29,14 @@ services:
       - ${DOWNLOADSDIR}:/downloads
       - ${MEDIADIR_TV}:/tv
 ```
-### Volumes
+
 In the example above,
 
-* **image** is the Container that you're using but also the quasi URL Docker will attempt to pull it from. 
-* **container_name** is the human readable name Docker will use to describe it.
+**image** is the Container that you're using but also the quasi URL Docker will attempt to pull it from. 
 
+**container_name** is the human readable name Docker will use to describe it.
+
+### Volumes
 During the Getting Started section, you set **volumes** for your configuration, download and media etc in the`GLOBAL` section. 
 
 The path to Sonarr's config in the above example, broken up, is `${DOCKERCONFDIR}/sonarr` then the deliminator `:` followed by `/config`
