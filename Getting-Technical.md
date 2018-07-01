@@ -93,9 +93,11 @@ The DockSTARTer generator will look in your `~/.docker/compose/.apps/APPNAME/` f
 
 You can create an override from scratch, but the easiest way to get started will be to copy the `APPNAME.yml` file to `APPNAME.override.yml`. Ex:
 
+```
 cd ~/.docker/compose/.apps/sonarr/
 cp sonarr.yml sonarr.override.yml
 nano sonarr.override.yml
+```
 
 Then edit the file to include your tweaks. Anything that is already in the original file that you wish to keep does not need to be included in your override file, but you MUST keep the nesting/indentation!
 
