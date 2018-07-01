@@ -1,4 +1,4 @@
-## `This page has been merged with the "Getting Technical" section of the Wiki and is now out of date.`
+> **This page has been merged with the [Getting Technical](https://github.com/GhostWriters/DockSTARTer/wiki/Getting-Technical) page in the [Overrides](https://github.com/GhostWriters/DockSTARTer/wiki/Getting-Technical#overrides) section of the Wiki. This page is incomplete and out of date and sometimes just wrong.**
 
 The yml files included with DockSTARTer are NOT meant to be modified and will be updated by the repo from time to time. If you would like to make some adjustments the best way is to use an override file.
 
