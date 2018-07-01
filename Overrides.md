@@ -1,3 +1,5 @@
+## `This page has been merged with the "Getting Technical" section of the Wiki and is now out of date.`
+
 The yml files included with DockSTARTer are NOT meant to be modified and will be updated by the repo from time to time. If you would like to make some adjustments the best way is to use an override file.
 
 The DockSTARTer generator will look in your `~/.docker/compose/.apps/APPNAME/` folders for files called `APPNAME.override.yml` (ex: `~/.docker/compose/.apps/sonarr/sonarr.override.yml`). Anything you set in an `APPNAME.override.yml` file will be merged in and take priority over the regular configurations.
