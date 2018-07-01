@@ -11,7 +11,7 @@ sudo bash ~/.docker/main.sh -i
 ```
 This script does the following:
 - Update your system using `apt-get`
-- Install `curl`, `git`, and `grep` (git should already be installed if you started at the top of this guide, but it's here just in case)
+- Install `curl`, `git`, `grep`, and `sed` (git should already be installed if you started at the top of this guide, but it's here just in case)
 - Install [yq](https://github.com/mikefarah/yq) - by downloading the binary from source and installing it locally, used for piecing together YAML files
 - Install [docker](https://github.com/docker/docker-install) - by downloading via the official docker-install script, used to run containers
 - Install [docker machine completion](https://docs.docker.com/machine/completion/) - by downloading the binary from source and installing it locally, provides tab completion for docker in bash shell (just a nice extra to have)
