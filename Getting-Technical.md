@@ -8,7 +8,7 @@
 DockSTARTer works by generating the configuration that **[Compose](https://docs.docker.com/compose/)** uses. A linux "pro" might use Compose to do what DockSTARTer does themselves but it would still take a lot longer.
 > Compose is a tool for defining and running multi-container Docker applications. To learn more about Compose refer to the following [documentation](https://docs.docker.com/compose/).
 
-_Compose_ works by reading [YAML (*.yml)](https://en.wikipedia.org/wiki/YAML#Example) configuration files with the paths, ports and paramters each Container should run with.  
+_Compose_ works by reading [YAML (*.yml)](https://en.wikipedia.org/wiki/YAML#Example) configuration files with the paths, ports and parameters each Container should run with.  
 
 ## YML Files
 * **DO NOT EDIT THESE FILES DIRECTLY.** _Overriding_ these settings is easy but you must create a new file first. See the section, _Overrides_, below.
@@ -82,16 +82,19 @@ The ports for access to (and from) your apps are manipulated in your `.env`ironm
 
 If you were to edit the `.env` for sonarr to the above, and run the generator again, you would then access Sonarr at `http://app.address:6969/calendar` instead of the default port, 8989. 
 
- * _Do not change your apps internal ports unless you know what you are doing._ And unless you want to run Transmission and RuTorrent side by side, I can't think of a good reason to change them in `.env` either. 
+ * **Do not change your apps internal ports unless you know what you are doing.** For instance, if you change Sonarr's internal port to 4545, it will still listen on 8989 by default. So then, you won't be able to access the WebGUI and without that, I don't even know where to begin changing the port in Sonarr's config files. And unless you want to run Transmission and RuTorrent side by side, I can't think of a good reason to change them in `.env` either. 
 
 
 
 # Overrides
-The yml files included with DockSTARTer are NOT meant to be modified and will be updated by the repo from time to time. If you would like to make some adjustments the best way is to use an override file.
+The YML files included with DockSTARTer are NOT meant to be modified and will be updated by the repo from time to time. If you would like to make some adjustments the best way is to use an override file.
 
 The DockSTARTer generator will look in your `~/.docker/compose/.apps/APPNAME/` folders for files called `APPNAME.override.yml` (ex: `~/.docker/compose/.apps/sonarr/sonarr.override.yml`). Anything you set in an `APPNAME.override.yml` file will be merged in and take priority over the regular configurations.
 
-You can create an override from scratch, but the easiest way to get started will be to copy the `APPNAME.yml` file to `APPNAME.override.yml`. Ex:
+* **Your override YML must include ALL the volumes in the default YML.** If you want to change Sonarr's TV folder, you must still list the Download folder as well. Otherwise, Compose will interpret that as you not wanting the volume at all.
+* If you want the container to be able to look in two different locations, for the same share, you can mount it twice in the override, but one of them must be the same as in the default.
+
+You can create an override from scratch, but the ~~easiest~~ **best** way to get started will be to copy the `APPNAME.yml` file to `APPNAME.override.yml`. Ex:
 
 ```
 cd ~/.docker/compose/.apps/sonarr/
@@ -103,7 +106,7 @@ Then edit the file to include your tweaks. Anything that is already in the origi
 
 ***
 
-Good Example:
+### Good Example:
 ```
 services:
   sonarr:
@@ -112,6 +115,7 @@ services:
       - /etc/localtime:/etc/localtime:ro
       - ${DOWNLOADSDIR}:/data
       - ${MEDIADIR_TV}:/media
+      - ${MEDIADIR_TV}:/tv
 ```
 When merged with the included files this will result in:
 ```
@@ -130,15 +134,17 @@ services:
       - /etc/localtime:/etc/localtime:ro
       - ${DOCKERCONFDIR}/sonarr:/config
       - ${DOWNLOADSDIR}:/data
-      - ${DOWNLOADSDIR}:/downloads
       - ${MEDIADIR_TV}:/media
       - ${MEDIADIR_TV}:/tv
 ```
 Notice that some values are overwritten while others are combined.
+[Compose](https://docs.docker.com/compose/) has read only one `${DOWNLOADSDIR}` and so overridden the default path of `/downloads` with `/data`.
+
+However, it has seen _two_ listings for ${MEDIADIR_TV} so mapped them both.
 
 ***
 
-Bad Example: (not properly nested inside `services:` and `sonarr:`)
+### Bad Example
 ```
 image:           binhex/arch-sonarr
 volumes:
@@ -146,3 +152,5 @@ volumes:
   - ${DOWNLOADSDIR}:/data
   - ${MEDIADIR_TV}:/media
 ```
+
+In this example the main problem is simply that the YaML snippet isn't formatted correctly. It reads indentation similarly to Python, it won't assume indenting. The `volumes` line (and everything below) should be indented out another two spaces.
