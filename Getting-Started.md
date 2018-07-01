@@ -43,7 +43,7 @@ sudo bash ~/.docker/main.sh -g
 ```
 This script verifies the dependencies above and installs or updates them as needed, then creates a file `~/.docker/compose/docker-compose.yml` based on the variables you configured in your `.env` file. The generator script will prompt to run your selected containers after creating the file.
 
-We encourage you to have a look at the generated `docker-compose.yml` file, however if you wish to make changes please consider using overrides (documentation coming soon).
+We encourage you to have a look at the generated `docker-compose.yml` file, however if you wish to make changes please consider using overrides. Documentation is in the next page, (here)[https://github.com/GhostWriters/DockSTARTer/wiki/Getting-Technical#overrides] in the (Getting Technical)[https://github.com/GhostWriters/DockSTARTer/wiki/Getting-Technical] page. If you're not familiar with Docker & Compose, you should read the whole page, not just the section on Overrides. 
 
 If you make any changes to your `.env` file (such as changing a port or enabling a new app) you need to rerun the generator which will rebuild only the affected containers.
 
