@@ -92,8 +92,8 @@ The YML files included with DockSTARTer are NOT meant to be modified and will be
 The DockSTARTer generator will look in your `~/.docker/compose/.apps/APPNAME/` folders for files called `APPNAME.override.yml` (ex: `~/.docker/compose/.apps/sonarr/sonarr.override.yml`). Anything you set in an `APPNAME.override.yml` file will be merged in and take priority over the regular configurations.
 
 * **Your override YML must include ALL the volumes in the default YML.** If you want to change Sonarr's TV folder, you must still list the Download folder as well. Otherwise, Compose will interpret that as you not wanting the volume at all.
-* If you want the container to be able to look in two different locations, for the same share, you can mount it twice in the override, but one of them must be the same as in the default.
-
+* If you want the container to be able to look in two different locations, for the same share, you can mount it twice in the override, but one of them must be the same as in the default. This can be useful if for instance, you want to use a container that refuses to mount in a default location, for instance, `ecko/utorrent` insists that downloads be in `/utorrent/data`. So if you were to map `/utorrent/data` to `/downloads` in Sonarr as
+ well, Sonarr would be able to retrieve files from both `utorrent` and `NZBGet`. Otherwise, path mapping in Sonarr would be necessary.
 You can create an override from scratch, but the ~~easiest~~ **best** way to get started will be to copy the `APPNAME.yml` file to `APPNAME.override.yml`. Ex:
 
 ```
