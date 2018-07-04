@@ -46,7 +46,9 @@ sudo bash ~/.docker/main.sh -g
 The team is currently developing with support for Linux systems that support APT, and are generally hardware agnostic. We imagine DockSTARTer will behave nicely on any of the systems mentioned in the "support map" section near the top, [here](https://get.docker.com/). Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
 
 A user reported issues installing on HypriotOS, a debian based distro for arm devices that has Docker included. It's installation of Docker was non standard and did not play nice. It was resolved [here](https://github.com/GhostWriters/DockSTARTer/wiki/FAQ-(VPN-&-Issues)#chmod-cannot-access-usrlocalbindocker-compose-no-such-file-or-directory) but personally I would recommend using a more vanilla distro.
- 
+
+In Raspbian, it may be necessary to set the absolute path for your configuration in the `.env`. If you don't know what that means, don't worry, it's covered in Getting Started, in this Wiki.
+
 ### Supported Hardware
 Anything Ubuntu runs on? Two gigs of RAM is nicer than one?
 ### Windows Support?
