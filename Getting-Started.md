@@ -29,10 +29,28 @@ cp .env.example .env
 ```
 Edit the file using something like `nano .env` (ctrl+x will prompt to save and exit the nano editor)
 
-You will need to fill out all of the **Universal** section at the top except the `EMAIL_SERVER_` variables. You can find your PUID by running `id -u ${USER}`. You can find your PGID by running `id -g ${USER}`. You should make sure your system timezone is set correctly, and then also supply your timezone in the `TZ` variable (see [List of tz database time zones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)).
+#### Universal Section 
+You will need to fill out all of variables in the top most **Universal** section except the `EMAIL_SERVER_` variables.
 
-Navigate through the file and locate the `APPNAME_ENABLED` variables for the apps you wish to use and change their values from `false` to `true`. You may also need to fill in or adjust any other variables prefixed with the `APPNAME_` that you're enabling.
+You can find your **PUID** by running `id -u ${USER}`.
 
+You can find your **PGID** by running `id -g ${USER}`.
+
+Inside **DOCKERCONFDIR**, a folder for each app will be created for it's configuration.
+
+On Raspbian and perhaps other flavours, configs have been saved in `/home/root/.docker/config` regardless of what PUID and GUID are set. In this case, just set it to the absolute path you want instead of '~/` but the GUI release will work around this.
+
+> * thanks to Patrick for letting us know!
+
+**${TZ}** You should make sure your system's timezone is set correctly, and then also supply your timezone in the `TZ` variable (see [List of tz database time zones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)).
+
+#### Application Specific Section
+
+Navigate through the file and locate the `APPNAME_ENABLED` variables for the apps you wish to use and change their values from `false` to `true`.
+
+You may also need to fill in or adjust any other variables prefixed with the `APPNAME_` that you're enabling.
+
+* This is the best place to change your default ports.
 * Please note, Portainer and WatchTower are enabled by default. [Portainer](https://hub.docker.com/r/portainer/portainer/) provides a snazzy management interface at `your.ip.address:9000` and [Watchtower](https://hub.docker.com/r/v2tec/watchtower/) checks for updates to the Containers you are using, __NOT__ DockSTARTer itself.
 See [here](https://github.com/GhostWriters/DockSTARTer/wiki/FAQ-(VPN-&-Issues)#watchtower-and-portainer-i-didnt-select-them-but-they-installed-anyway) for a (little) more or you can disable them if you wish.
 
