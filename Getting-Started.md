@@ -1,4 +1,10 @@
-> As of 6/1/2018 these instructions are for use with the pre-release of DockSTARTer.
+### Update and reboot your system
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo reboot
+```
+These commands may need to be run separately. Please complete all of these steps before attempting to use DockSTARTer for the first time.
 ### Clone the repo
 ```
 sudo apt-get install git
