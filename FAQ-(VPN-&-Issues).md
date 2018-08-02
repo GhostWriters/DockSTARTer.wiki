@@ -83,3 +83,8 @@ sudo bash ~/.docker/main.sh -g
 And then launch with fingers crossed.
 
 `sudo docker-compose up -d`
+
+### Creating network "compose_default" with the default driver ERROR: could not find an available, non-overlapping IPv4 address pool among the defaults to assign to the network
+
+This error can occur if your connected to a VPN while setting up the containers. Simply temporarily disconnect your VPN connection until the containers have been created and then reconnect again.
+
