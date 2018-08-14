@@ -2,7 +2,7 @@ NOTICE: We will do our best to keep this list up to date, but the most accurate 
 
 |Application|Description|x86|aarch64|armhf|
 |-|:-:|:-:|:-:|:-:|
-|[Bazarr](https://github.com/morpheus65535/bazarr)|Bazarr is a companion application to Sonarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show and Bazarr takes care of everything for you.|:heavy_check_mark:|:x:|:x:|
+|[Bazarr](https://github.com/morpheus65535/bazarr)|Bazarr is a companion application to Sonarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show and Bazarr takes care of everything for you.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Deluge](https://deluge-torrent.org/)|Deluge is a lightweight, Free Software, cross-platform BitTorrent client. Full Encryption. WebUI.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[DuckDNS](https://www.duckdns.org)|Free service which will point a DNS (sub domains of duckdns.org) to an IP of your choice.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
