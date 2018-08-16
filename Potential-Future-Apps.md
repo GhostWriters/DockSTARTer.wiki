@@ -7,7 +7,6 @@
 | htpcmanager | https://hub.docker.com/r/linuxserver/htpcmanager/ |
 | kodi | Undecided, possibly https://github.com/linuxserver/docker-kodi-headless (this is headless, I haven't found a container with the full app yet) |
 | madsonic | https://hub.docker.com/r/madsonic/alpine-madsonic/ |
-| mylar | https://hub.docker.com/r/linuxserver/mylar/ |
 | netdata | https://hub.docker.com/r/firehol/netdata/tags/ |
 | nextcloud | https://hub.docker.com/r/linuxserver/nextcloud/ |
 | openvpn-server | Undecided, maybe https://github.com/kylemanna/docker-openvpn |
