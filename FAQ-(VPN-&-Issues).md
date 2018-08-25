@@ -107,7 +107,7 @@ If you too are running into issues with creating a reverse proxy config for Delu
 ```
 location /deluge {
 	#auth_request /auth-admin;
-	        proxy_pass http://x.x.x.x:8112/; # IP address of the VM host docker is running on
+	        proxy_pass http://deluge:8112/; # IP address of the VM host docker is running on
 	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
 	        add_header X-Frame-Options SAMEORIGIN;
 	}
@@ -119,7 +119,7 @@ Example:
 ```
 location /deluge {
 	#auth_request /auth-admin;
-	        proxy_pass http://x.x.x.x:8112/; # IP address of the VM host docker is running on
+	        proxy_pass http://deluge:8112/; # IP address of the VM host docker is running on
 	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
                 proxy_set_header X-Forwarded-Host $http_host;
 	}
