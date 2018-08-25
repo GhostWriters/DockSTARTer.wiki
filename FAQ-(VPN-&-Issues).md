@@ -113,3 +113,14 @@ location /deluge {
 	}
 ```
 Then restart your LetsEncrypt Container, and in this case you should be able to access it via https://subdomain.appropriateaddress.com/deluge.
+
+Also to note with Deluge (And other nginx configurations): If you are serving up your environment on a port OTHER than 80, you can use $http_host instead.
+Example:
+```
+location /deluge {
+	#auth_request /auth-admin;
+	        proxy_pass http://x.x.x.x:8112/; # IP address of the VM host docker is running on
+	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
+                proxy_set_header X-Forwarded-Host $http_host;
+	}
+```
