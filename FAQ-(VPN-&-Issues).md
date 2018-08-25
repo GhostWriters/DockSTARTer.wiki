@@ -102,4 +102,14 @@ Upon starting up Plex for the first time, it may be needed to follow these steps
 5. Run `sudo bash ~/.docker/main.sh -g`
 6. Go back to http://x.x.x.x:32400/web (x.x.x.x being the IP of your Plex server) and you should be able to complete FTS.
 
-
+### Deluge Reverse Proxy Info
+If you too are running into issues with creating a reverse proxy config for Deluge, this should work. Put this in deluge.subfolder.conf: 
+```
+location /deluge {
+	#auth_request /auth-admin;
+	        proxy_pass http://x.x.x.x:8112/; # IP address of the VM host docker is running on
+	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
+	        add_header X-Frame-Options SAMEORIGIN;
+	}
+```
+Then restart your LetsEncrypt Container, and in this case you should be able to access it via https://subdomain.appropriateaddress.com/deluge.
