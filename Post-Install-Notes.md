@@ -1,13 +1,13 @@
 # Post Installation Information
 
 ## Default URL's for Services:
-Enjoy.
+For convenience:
 * Organizr: http://domain.com:8080
 * Duplicati: http://domain.com:8200
 * Jackett: http://domain.com:9117
 * Netdata: http://domain.com:19999
 * Nzbget: http://domain.com:6789 
-  * (Default Username/Password **PLEASE CHANGE THIS ON YOUR INSTALL**: nzbget/tegbzn6789)
+  * (Default Username/Password: nzbget/tegbzn6789)
 * Plex: http://domain.com:32400/web/
 * Portainer: http://domain.com:9000
 * Radarr: http://domain.com:7878
@@ -16,6 +16,8 @@ Enjoy.
 * Deluge: http://domain.com:8112 
   * (Default password: deluge)
 * Ombi: http://domain.com:3579
+
+**_It should go without saying that you should change these default passwords in your own environment._**
 
 ## Netdata
 By default, netdata will pull from a UID for the container itself to display in the list of netdata servers you have, so you would see something like '0f2342dac'. To define this and make it more readable/recognizable for you (In case you have multiple netdata servers):
