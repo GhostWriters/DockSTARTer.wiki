@@ -22,8 +22,8 @@ For convenience:
 ## Netdata
 By default, netdata will pull from a UID for the container itself to display in the list of netdata servers you have, so you would see something like '0f2342dac'. To define this and make it more readable/recognizable for you (In case you have multiple netdata servers):
 1. Stop the netdata container.
-2. Create this file: [~/.docker/compose/.apps/netdata/netdata.override.yml](https://gist.github.com/nemchik/ec4615bad7b9b53ef35c2fafcd07327b) and change ${HOSTNAME} to your.appropriateaddress.com.
-3. Once this is done, re-run sudo bash ~/.docker/main.sh -g
+2. Create this file: [~/.docker/compose/.apps/netdata/netdata.override.yml](https://gist.github.com/nemchik/ec4615bad7b9b53ef35c2fafcd07327b) and change `${HOSTNAME}` to `your.appropriateaddress.com`.
+3. Once this is done, re-run `sudo bash ~/.docker/main.sh -g`
 
 For Reverse Proxy configuration, we'll use this template from guys who already thought of this at [organizrTools](https://github.com/organizrTools). 
 
@@ -68,7 +68,7 @@ LETSENCRYPT_SUBDOMAINS=
 LETSENCRYPT_EMAIL=user@domain.com
 LETSENCRYPT_URL=appropriateaddress.com
 ```
-3. Copy organizr.subfolder.conf.sample to organizr.subfolder.conf in ~/.docker/config/letsencrypt/nginx/proxy-confs
+3. `cp organizr.subfolder.conf.sample organizr.subfolder.conf` in ~/.docker/config/letsencrypt/nginx/proxy-confs
 4. Edit ~/.docker/config/letsencrypt/nginx/site-confs/default and comment out the following (As shown):
 ```
 #       location / {
