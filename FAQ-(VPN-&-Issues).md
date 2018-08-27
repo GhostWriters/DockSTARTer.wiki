@@ -10,6 +10,11 @@ Generally speaking, your configuration _does_ point to the port you specify, whi
 ## VPNs
 At the moment VPN is only available where we have found a easily configured container that runs as its own self contained unit. TransmissionVPN, SabNzbDVPN, DelugeVPN & rTorrentVPN are currently available in the VPN branch but please beware that whilst the whole project is in pre-release, some branches are more beta than others.
 
+To check that you have been properly connected to your VPN when torrenting, you can use one of the below tools
+
+http://www.doileak.com/
+http://ipmagnet.services.cbcdn.com/
+
 ### Using a VPN for Everything ?
 In my humble opinion, and I am not the author of this software, but at this stage I recommend installing OpenVPN as you normally would ( in /etc/openvpn etc etc) and then having the Docker service started and stopped by the up / down scripts.
 
