@@ -26,7 +26,7 @@ NOTICE: We will do our best to keep this list up to date, but the most accurate 
 |[Nextcloud](https://nextcloud.com/)|Gives you access to all your files wherever you are.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[NZBGet](https://nzbget.net/)|NZBGet is a usenet downloader, written in C++ and designed with performance in mind to achieve maximum download speed by using very little system resources.|:heavy_check_mark:|:x:|:heavy_check_mark:|
 |[Ombi](https://ombi.io/)|Ombi is a self-hosted web application that automatically gives your shared Plex or Emby users the ability to request content by themselves! Ombi can be linked to multiple TV Show and Movie DVR tools to create a seamless end-to-end experience for your users.|:heavy_check_mark:|:x:|:heavy_check_mark:|
-|[Organizr](https://github.com/causefx/Organizr)|HTPC/Homelab Services Organizer - Written in PHP.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Organizr](https://github.com/causefx/Organizr)|HTPC/Homelab Services Organizer - Written in PHP.|:heavy_check_mark:|:x:|:heavy_check_mark:|
 |[Plex](https://www.plex.tv)|A media server that allows you to aggregate all your personal media and access it anywhere you go.|:heavy_check_mark:|:x:|:x:|
 |[Plex Requests](plexrequests.8bits.ca)|Simple automated way for users to request new content for Plex.|:heavy_check_mark:|:x:|:x:|
 |[Portainer](https://portainer.io)|Lightweight management ui which allows you to easily manage your docker hosts.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
