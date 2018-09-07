@@ -31,6 +31,7 @@ NOTICE: We will do our best to keep this list up to date, but the most accurate 
 |[Plex Requests](plexrequests.8bits.ca)|Simple automated way for users to request new content for Plex.|:heavy_check_mark:|:x:|:x:|
 |[Portainer](https://portainer.io)|Lightweight management ui which allows you to easily manage your docker hosts.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Portainer Agent](https://portainer.readthedocs.io/en/stable/agent.html)|An agent used to manage all the resources in a Swarm cluster.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[qBittorrent](https://www.qbittorrent.org/)|Cross-platform free and open-source BitTorrent client.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Radarr](https://radarr.video/)|Radarr is an independent fork of Sonarr reworked for automatically downloading movies via Usenet and BitTorrent.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[ruTorrent](https://github.com/Novik/ruTorrent)|Popular rtorrent client with a webui for ease of use.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[SABnzbd](https://sabnzbd.org/)|SABnzbd is a program to download binary files from Usenet servers. Many people upload all sorts of interesting material to Usenet and you need a special program to get this material with the least effort.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
