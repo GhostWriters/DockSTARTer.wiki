@@ -32,23 +32,23 @@ You can disable auto starting of the containers by disabling the docker service.
 
 My vpnup.sh consists of
 
-`#!/bin/bash`
-
-& ONE of the following two lines
 ```
-systemctl start docker
-/etc/init.d/docker start
+#!/bin/bash
+if [[ -L "/sbin/init" ]]; then
+    systemctl start docker
+else
+    /etc/init.d/docker start
+fi
 ```
 and Down - 
-`#!/bin/bash`
-
-followed by
-
-`systemctl stop docker`
-
-or
-
-`/etc/init.d/docker stop`
+```
+#!/bin/bash
+if [[ -L "/sbin/init" ]]; then
+    systemctl stop docker
+else
+    /etc/init.d/docker stop
+fi
+```
 
 
 * If you make changes to the `.env`ironment file, you will need to run the generator again. If you stop the OpenVPN service, thereby stopping Docker, the generation might not work. Start your OpenVPN service and run the generation again if it didn't work.
