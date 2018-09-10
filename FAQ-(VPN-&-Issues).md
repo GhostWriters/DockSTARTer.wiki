@@ -19,6 +19,7 @@ sudo reboot
 
 To check that you have been properly connected to your VPN when torrenting, you can use one of the below tools
 
+* https://torguard.net/checkmytorrentipaddress.php
 * http://www.doileak.com/
 * http://ipmagnet.services.cbcdn.com/
 
