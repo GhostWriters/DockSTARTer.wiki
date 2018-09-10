@@ -12,7 +12,8 @@ At the moment VPN is only available where we have found a easily configured cont
 
 The torrentVPN containers require an adjustment to your host system:
 ```
-sudo echo "iptable_mangle" > /etc/modules-load.d/iptable_mangle.conf
+echo "iptable_mangle" | sudo tee /etc/modules-load.d/iptable_mangle.conf
+echo "tun" | sudo tee /etc/modules-load.d/tun.conf
 sudo reboot
 ```
 
