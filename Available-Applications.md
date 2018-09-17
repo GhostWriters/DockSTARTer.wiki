@@ -1,14 +1,16 @@
 NOTICE: We will do our best to keep this list up to date, but the most accurate information can be found here https://github.com/GhostWriters/DockSTARTer/tree/master/compose/.apps
 
-|Application|Description|x86|aarch64|armhf|
+|Application|Description|x86_64|aarch64|armhf|
 |-|:-:|:-:|:-:|:-:|
 |[Bazarr](https://github.com/morpheus65535/bazarr)|Bazarr is a companion application to Sonarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show and Bazarr takes care of everything for you.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Calibre-Web](https://github.com/janeczku/calibre-web)|Calibre-Web is a web app providing a clean interface for browsing, reading and downloading eBooks using an existing Calibre database.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Deluge](https://deluge-torrent.org/)|Deluge is a lightweight, Free Software, cross-platform BitTorrent client. Full Encryption. WebUI.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[DDClient](https://sourceforge.net/p/ddclient/wiki/Home/)|DDclient is a Perl client used to update dynamic DNS entries for accounts on Dynamic DNS Network Service Provider.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[DuckDNS](https://www.duckdns.org)|Free service which will point a DNS (sub domains of duckdns.org) to an IP of your choice.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Duplicati](https://www.duplicati.com)|Store backups online with strong encryption. Works with FTP, SSH, WebDAV, OneDrive, Amazon S3, Google Drive and many others.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Emby](https://emby.media)|A media server designed to organize, play, and stream audio and video to a variety of devices.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|[Glances](https://nicolargo.github.io/glances/)|Glances is a cross-platform system monitoring tool written in Python.|:heavy_check_mark:|:x:|:x:|
 |[Headphones](https://github.com/rembo10/headphones)|Headphones is an automated music downloader for NZB and Torrent, written in Python. It supports SABnzbd, NZBget, Transmission, µTorrent, Deluge and Blackhole.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Heimdall](https://heimdall.site/)|Application dashboard and launcher.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Home Assistant](https://www.home-assistant.io/)|Home Assistant is an open-source home automation platform running on Python 3. Track and control all devices at home and automate control. Perfect to run on a Raspberry Pi.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
