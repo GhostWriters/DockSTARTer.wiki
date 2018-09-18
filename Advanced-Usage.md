@@ -4,7 +4,7 @@ Assuming you already followed the installation steps in the readme, there are al
 
 #### Run the docker install script
 ```
-sudo bash ~/.docker/main.sh -i
+sudo ds -i
 ```
 This script does the following:
 - Update your system using `apt-get`
@@ -19,7 +19,7 @@ When the script finishes it will prompt you to reboot.
 
 #### Run the generator
 ```
-sudo bash ~/.docker/main.sh -g
+sudo ds -g
 ```
 This script verifies the dependencies above and installs or updates them as needed, then creates a file `~/.docker/compose/docker-compose.yml` based on the variables you configured in your `.env` file. The generator script will prompt to run your selected containers after creating the file.
 
@@ -29,11 +29,11 @@ If you make any changes to your `.env` file (such as changing a port or enabling
 
 #### To update DockSTARTer
 ```
-sudo bash ~/.docker/main.sh -u
+sudo ds -u
 ```
 This should get you the latest changes to DockSTARTer. Next you will want to ensure your `.env` file is updated as well:
 ```
-sudo bash ~/.docker/main.sh -e
+sudo ds -e
 ```
 Then you may want to edit your `.env` file and run the generator again to bring up new apps or changes to existing apps.
 
