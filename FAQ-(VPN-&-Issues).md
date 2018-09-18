@@ -10,7 +10,7 @@ Generally speaking, your configuration _does_ point to the port you specify, whi
 ## VPNs
 At the moment VPN is only available where we have found a easily configured container that runs as its own self contained unit. TransmissionVPN, SabNzbDVPN, DelugeVPN & rTorrentVPN are currently available.
 
-The torrentVPN containers require an adjustment to your host system:
+The VPN containers require an adjustment to your host system:
 ```
 echo "iptable_mangle" | sudo tee /etc/modules-load.d/iptable_mangle.conf
 echo "tun" | sudo tee /etc/modules-load.d/tun.conf
@@ -54,24 +54,24 @@ fi
 * If you make changes to the `.env`ironment file, you will need to run the generator again. If you stop the OpenVPN service, thereby stopping Docker, the generation might not work. Start your OpenVPN service and run the generation again if it didn't work.
 ```
 cd ~/.docker/compose
-sudo bash ~/.docker/main.sh -g
+sudo ds -g
 
 ```
 
 ## System Requirements
 ### Supported Operating Systems
-The team is currently developing with support for Linux systems that support APT, and are generally hardware agnostic. We imagine DockSTARTer will behave nicely on any of the systems mentioned in the "support map" section near the top, [here](https://get.docker.com/). Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
+We imagine DockSTARTer will behave nicely on any of the systems mentioned in the "support map" section near the top [here](https://get.docker.com/). Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
 
-A user reported issues installing on HypriotOS, a debian based distro for arm devices that has Docker included. It's installation of Docker was non standard and did not play nice. It was resolved [here](https://github.com/GhostWriters/DockSTARTer/wiki/FAQ-(VPN-&-Issues)#chmod-cannot-access-usrlocalbindocker-compose-no-such-file-or-directory) but personally I would recommend using a more vanilla distro.
+A user reported issues installing on HypriotOS, a Debian based distro for ARM devices that has Docker included. It's installation of Docker was non standard and did not play nice. It was resolved [here](https://github.com/GhostWriters/DockSTARTer/wiki/FAQ-(VPN-&-Issues)#chmod-cannot-access-usrlocalbindocker-compose-no-such-file-or-directory) but personally I would recommend using a more vanilla distro.
 
 In Raspbian, it may be necessary to set the absolute path for your configuration in the `.env`. If you don't know what that means, don't worry, it's covered in Getting Started, in this Wiki.
 
 ### Supported Hardware
-Anything Ubuntu runs on? Two gigs of RAM is nicer than one?
+Raspberry Pi or better? ARM architecture will be limited compared to x86_64 as far as app selection.
 ### Windows Support?
 Have you considered a Virtual Machine? Windows 8.1 has VM support built in. This has some benefits over running the same programs on windows, it allows you to essentially "sandbox" all your apps and best of all, you'll have a reason to still be here!
 
-[Read this guide here](http://www.dereferer.org/?https://www.windowscentral.com/how-run-linux-distros-windows-10-using-hyper-v) to get up and running with Linux essentially running as a app within Windows. Just remember to get the server ISO, Linux is generally pretty lean but an idle fresh install of Ubuntu (server) uses less than 200mb of memory and about 5gb minimum storage.
+[Read this guide here](https://www.windowscentral.com/how-run-linux-distros-windows-10-using-hyper-v) to get up and running with Linux essentially running as a app within Windows. Just remember to get the server ISO, Linux is generally pretty lean but an idle fresh install of Ubuntu (server) uses less than 200mb of memory and about 5gb minimum storage.
 
 ## WatchTower and Portainer: I didn't select them but they installed anyway?
 They are installed by default and the below blurbs from their official documentation should explain why but you can disable either or both of them if you want. 
@@ -94,8 +94,7 @@ sudo pip install docker-compose
 ```
 After that try the generator again
 ```
-cd ~/.docker/compose
-sudo bash ~/.docker/main.sh -g
+sudo ds -g
 ```
 And then launch with fingers crossed.
 
@@ -112,7 +111,7 @@ Upon starting up Plex for the first time, it may be needed to follow these steps
 2. Edit ~/.docker/compose/.env
 3. Set PLEX_CLAIM=    to use the claim token you generated from the link.
 4. Kill the Plex container
-5. Run `sudo bash ~/.docker/main.sh -g`
+5. Run `sudo ds -g`
 6. Go back to http://x.x.x.x:32400/web (x.x.x.x being the IP of your Plex server) and you should be able to complete FTS.
 
 ### Deluge Reverse Proxy Info
