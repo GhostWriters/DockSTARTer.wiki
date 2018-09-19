@@ -2,6 +2,7 @@ NOTICE: We will do our best to keep this list up to date, but the most accurate 
 
 |Application|Description|x86_64|aarch64|armhf|
 |-|:-:|:-:|:-:|:-:|
+|[Airsonic](https://github.com/airsonic/airsonic)|Free and Open Source community driven media server.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Bazarr](https://github.com/morpheus65535/bazarr)|Bazarr is a companion application to Sonarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show and Bazarr takes care of everything for you.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Calibre-Web](https://github.com/janeczku/calibre-web)|Calibre-Web is a web app providing a clean interface for browsing, reading and downloading eBooks using an existing Calibre database.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |[Couchpotato](https://couchpota.to)|Download movies automatically, easily and in the best quality as soon as they are released, via usenet or torrents.|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
