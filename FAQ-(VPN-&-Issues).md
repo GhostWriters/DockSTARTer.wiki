@@ -108,8 +108,7 @@ This error can occur if your connected to a VPN while setting up the containers.
 ```
 docker stop plex
 export PLEX_MEDIA_SERVER_APPLICATION_SUPPORT_DIR="~/.docker/config/plex/Library/Application Support"
-curl -fsSL https://raw.githubusercontent.com/uglymagoo/plex-claim-server/master/plex-claim-server.sh
-chmod +x plex-claim-server.sh
+curl -fsSL https://raw.githubusercontent.com/uglymagoo/plex-claim-server/master/plex-claim-server.sh -o plex-claim-server.sh
 ```
 Get your Plex Claim Code (it's only valid some minutes): https://www.plex.tv/claim/
 ```
