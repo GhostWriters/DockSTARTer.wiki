@@ -104,17 +104,8 @@ And then launch with fingers crossed.
 
 This error can occur if your connected to a VPN while setting up the containers. Simply temporarily disconnect your VPN connection until the containers have been created and then reconnect again.
 
-### Plex first time setup:
-```
-docker stop plex
-export PLEX_MEDIA_SERVER_APPLICATION_SUPPORT_DIR="~/.docker/config/plex/Library/Application Support"
-curl -fsSL https://raw.githubusercontent.com/uglymagoo/plex-claim-server/master/plex-claim-server.sh -o plex-claim-server.sh
-```
-Get your Plex Claim Code (it's only valid some minutes): https://www.plex.tv/claim/
-```
-bash ./plex-claim-server.sh "$YOUR_CLAIM_CODE"
-sudo ds -g
-```
+### Plex first time setup
+This section is currently a under construction, but the basics are try host mode (ask in discord for help) or ssh tunnel into the container to complete the initial setup (google).
 
 ### Deluge Reverse Proxy Info
 If you too are running into issues with creating a reverse proxy config for Deluge, this should work. Put this in deluge.subfolder.conf: 
