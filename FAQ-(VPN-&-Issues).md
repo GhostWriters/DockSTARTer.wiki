@@ -136,3 +136,16 @@ location /deluge {
                 proxy_set_header X-Forwarded-Host $http_host;
 	}
 ```
+
+## Netdata
+### Notifications
+Add [health_alarm_notify.conf](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) to your netdata config directory. Populate the notification service(s) you want with login, tokens or similar that is applicable. Instructions found in [health_alarm_notify.conf](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf).
+
+Create health.d directory in netdata config directory. Add conf files from [health.d](https://github.com/netdata/netdata/tree/master/conf.d/health.d) for which modules you want alarms. Also note that one can remove alarms by commenting them in .conf files.
+
+### Get CPU temp from raspberry pi
+Netdata will not pick up cpu temp per default for raspberry pi. To activate chart for pi cpu temp add a file with name charts.d.conf in netdata config directory and add the following line.
+>  sensors=force
+
+### Get data for home assistant
+To identify the correct data group and element to input in netdata home assistant component use http://yournetdataip:19999/api/v1/allmetrics?format=json
