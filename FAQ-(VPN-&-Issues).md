@@ -174,3 +174,6 @@ Ombi:
 You will now get charts in netdata for ombi and hydra. Please add your ip and ports accordingly.
 
 To get alarms add [httpcheck.conf](https://github.com/netdata/netdata/blob/master/conf.d/health.d/httpcheck.conf) to your health.d directory. Dont forget to comment the unwanted alarms. Slow response alarm can be quite annoying.
+
+### Netdata badges
+Coming soon.
