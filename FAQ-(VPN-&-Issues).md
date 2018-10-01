@@ -152,7 +152,7 @@ To identify the correct data group and element to input in netdata home assistan
 
 ### Monitor services with netdata
 Create python.d directory in netdata config directory. Add [httpcheck.conf](https://github.com/netdata/netdata/blob/39385d786d0f2fd1b1aa05b571150f988d895f93/conf.d/python.d/httpcheck.conf) to your python.d directory. Edit according to instructions in file, suggestions is to add after last line. See example below.
-`
+```
 # This plugin is intended for simple cases. Currently, the accuracy of the response time is low and should be used as reference only.
 
 Hydra:
@@ -170,7 +170,7 @@ Ombi:
     status_accepted:
         - 200
     regex: '.*ombi.*'
-`
+```
 You will now get charts in netdata for ombi and hydra. Please add your ip and ports accordingly.
 
 To get alarms add [httpcheck.conf](https://github.com/netdata/netdata/blob/master/conf.d/health.d/httpcheck.conf) to yur health.d directory. Dont forget to comment the unwanted alarms. Slow response alarm can be quite annoying.
