@@ -7,9 +7,15 @@ The first thing to setup is your domain and email settings in `.docker\compose\.
 There are a number of sample proxy configuration files found in `.docker\config\letsencrypt\nginx\proxy-conf\` and in most cases will just need the .sample removed from the filename. Currently not every applicable app has an example configuration and are still being tested.
 
 Subfolder Example:
-`.docker\config\letsencrypt\nginx\proxy-conf\portainer.subfolder.conf.sample` can be renamed to `.docker\config\letsencrypt\nginx\proxy-conf\portainer.subfolder.conf`and will enable the service at `domain.com/portainer`
+```
+mv .docker\config\letsencrypt\nginx\proxy-conf\portainer.subfolder.conf.sample .docker\config\letsencrypt\nginx\proxy-conf\portainer.subfolder.conf
+```
+This will make Portainer availabl at `domain.com\portainer`
 
 Subdomain Example:
-`.docker\config\letsencrypt\nginx\proxy-conf\portainer.subdomain.conf.sample` can be renamed to `.docker\config\letsencrypt\nginx\proxy-conf\portainer.subdomain.conf`and will enable the service at `domain.com/portainer`
+```
+mv .docker\config\letsencrypt\nginx\proxy-conf\portainer.subdomain.conf.sample .docker\config\letsencrypt\nginx\proxy-conf\portainer.subdomain.conf
+```
+and will enable the service at `domain.com/portainer`
 
 Each time you change a proxy conf file you will need to restart the LetsEncrypt container.
