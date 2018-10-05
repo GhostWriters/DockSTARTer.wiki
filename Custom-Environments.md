@@ -39,7 +39,7 @@ This example shows that we are changing only the `volume` mounts on **airsonic**
 
 `docker-compose.override.yml`:
 ```
-version: "3.4" # change "3.4" to docker compose version
+version: "3.4"  # change "3.4" to match the version in docker-compose.yml
 services:
  airsonic:
    volumes:
@@ -50,4 +50,4 @@ services:
    - ${NEWENV_MUSIC}/playlists:/playlists
    - ${NEWENV_MUSIC}/podcasts:/podcasts
 ```
-_**NOTE**: docker compose version rarely changes, but this could a source of overriding problems._
+_**NOTE**: `docker-compose.yml` `version` rarely changes, but this could a source of overriding problems if it gets updated and your override doesn't._
