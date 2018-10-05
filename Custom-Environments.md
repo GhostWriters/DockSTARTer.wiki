@@ -7,7 +7,7 @@
 4. Change environment variables that fit your needs
 
 ## Updating 
-1. If the _docker-compose.yml_ happens to update a service, make sure that your overridden changes also include those changes
+If the _docker-compose.yml_ happens to update a service, make sure that your overridden changes also include those updated changes
 
 ## Examples
 This example shows that we are changing only the _volume_ mounts on **airsonic**:
