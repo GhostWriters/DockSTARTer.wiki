@@ -1,18 +1,18 @@
-# Changing an Environment Variable in `docker-compose.yml`
+# Changing an Environment Variable in _docker-compose.yml_
 ## Adding or Editing Environment Variables
-1. Do not change the `docker-compose.yml`
-    * `sudo ds -g` overwrites docker-compose.yml and any time you run `sudo ds -u` it overwrites all yml files in the .apps folder unless it's *.override.yml
-2. Copy `docker-compose.yml` to `docker-compose.override.yml`
-    * Copy only the services you need or adding to `docker-compose.override.yml`
+1. Do not change the _docker-compose.yml_
+    * `sudo ds -g` overwrites _docker-compose.yml_ and any time you run `sudo ds -u` it overwrites all yml files in the .apps folder unless it's _*.override.yml_
+2. Copy _docker-compose.yml_ to _docker-compose.override.yml_
+    * Copy only the services you need or adding to _docker-compose.override.yml_
 4. Change environment variables that fit your needs
 
 ## Updating 
-1. Make a list of your changes and append the new environments that `docker-compose.yml` has
+1. Make a list of your changes and append the new environments that _docker-compose.yml_ has
 
 ## Examples
-This example shows that we are changing only the `volume` mounts on **airsonic**:
+This example shows that we are changing only the _volume_ mounts on **airsonic**:
 
-`docker-compose.yml`:
+_docker-compose.yml_:
 ```
 ...
   airsonic:
@@ -37,7 +37,7 @@ This example shows that we are changing only the `volume` mounts on **airsonic**
 ...
 ```
 
-`docker-compose.override.yml`:
+_docker-compose.override.yml_:
 ```
 version: "3.4"  # change "3.4" to match the version in docker-compose.yml
 services:
@@ -50,4 +50,4 @@ services:
    - ${NEWENV_MUSIC}/playlists:/playlists
    - ${NEWENV_MUSIC}/podcasts:/podcasts
 ```
-_**NOTE**: `docker-compose.yml` `version` rarely changes, but this could a source of overriding problems if it gets updated and your override doesn't._
+_**NOTE**: docker-compose.yml `version` rarely changes, but this could a source of overriding problems if it gets updated and your override doesn't._
