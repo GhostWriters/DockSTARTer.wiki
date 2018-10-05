@@ -39,14 +39,14 @@ This example shows that we are changing only the `volume` mounts on **airsonic**
 
 `docker-compose.override.yml`:
 ```
-version: "3.4" # change "3.4" to whatever version of DS you're on
+version: "3.4" # change "3.4" to docker compose version
 services:
  airsonic:
-    volumes:
-    - /etc/localtime:/etc/localtime:ro
-    - ${DOCKERCONFDIR}/airsonic:/config
-    - ${DOCKERSHAREDDIR}:/shared
-    - ${NEWENV_MUSIC}:/music
-    - ${NEWENV_MUSIC}/playlists:/playlists
-    - ${NEWENV_MUSIC}/podcasts:/podcasts
+   volumes:
+   - /etc/localtime:/etc/localtime:ro
+   - ${DOCKERCONFDIR}/airsonic:/config
+   - ${DOCKERSHAREDDIR}:/shared
+   - ${NEWENV_MUSIC}:/music
+   - ${NEWENV_MUSIC}/playlists:/playlists
+   - ${NEWENV_MUSIC}/podcasts:/podcasts
 ```
