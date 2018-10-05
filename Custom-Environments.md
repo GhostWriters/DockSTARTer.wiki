@@ -9,7 +9,7 @@
 ## Updating 
 1. Make a list of your changes and append the new environments that `docker-compose.yml` has
 
-### Examples
+## Examples
 This example shows that we are changing only the `volume` mounts on **airsonic**.
 
 `docker-compose.yml`:
