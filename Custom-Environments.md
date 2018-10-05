@@ -5,4 +5,4 @@
 2. Copy `docker-compose.yml` to `docker-compose.override.yml`
 3. Change environment variables that fit your needs
 ## Updating 
-1. Make a list of your changes and append the new environments that `docker-compose.yml` has.
+1. Make a list of your changes and append the new environments that `docker-compose.yml` has
