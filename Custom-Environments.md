@@ -50,3 +50,4 @@ services:
    - ${NEWENV_MUSIC}/playlists:/playlists
    - ${NEWENV_MUSIC}/podcasts:/podcasts
 ```
+_**NOTE**: docker compose version rarely changes, but this could a source of overriding problems_
