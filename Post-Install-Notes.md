@@ -2,7 +2,6 @@
 
 ## Default URL's for Services:
 For convenience:
-* Organizr: http://domain.com:5805
 * Duplicati: http://domain.com:8200
 * Jackett: http://domain.com:9117
 * Netdata: http://domain.com:19999
