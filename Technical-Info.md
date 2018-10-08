@@ -42,7 +42,7 @@ During the Getting Started section, you set **volumes** for your configuration, 
 
 The path to Sonarr's config in the above example, broken up, is `${DOCKERCONFDIR}/sonarr` then the deliminator `:` followed by `/config`
 
-`${DOCKERCONFDIR}/sonarr` is the path on your computer that Sonarr will see when it looks in `/config`. In this way, all your Containers will have there own private folder in your global config mount.
+`${DOCKERCONFDIR}/sonarr` is the path on your computer that Sonarr will see when it looks in `/config`. In this way, all your Containers will have their own private folder in your global config mount.
 
 The `${DOWNLOADSDIR}` location is public to all apps that need it. That means Sonarr will be writing and reading from the same `${DOWNLOADSDIR}:/downloads' mounts as Radarr, SickBeard etc AND your download clients. Here's mine!
 
