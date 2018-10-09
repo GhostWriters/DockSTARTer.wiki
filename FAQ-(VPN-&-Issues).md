@@ -177,3 +177,6 @@ To get alarms add [httpcheck.conf](https://github.com/netdata/netdata/blob/maste
 
 ### Netdata badges
 Coming soon.
+
+### PiHole
+If you receive error messages about port conflicts with PiHole and port 53 you may need to edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` and then run `sudo systemctl restart systemd-resolved`
