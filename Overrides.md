@@ -6,8 +6,7 @@ If you would like to make some adjustments the best way is to use a `docker-comp
 
 Docker Compose will look for `~/.docker/compose/docker-compose.override.yml`. Anything you set in this file will be merged in and take priority over the regular configurations.
 
-* If you want the container to be able to look in two different locations for the same folder, you can add additional volumes to your override. This can be useful if for instance, you want to use a container that refuses to use a default location. For instance, `ecko/utorrent` insists that downloads be in `/utorrent/data`. So if you were to map `/utorrent/data` to `/downloads` in Sonarr as
- well, Sonarr would be able to retrieve files from both `utorrent` and `NZBGet`. Otherwise, path mapping in Sonarr would be necessary.
+You can combine configurations to override configurations for multiple different apps in this one single file.
 
 ***
 
