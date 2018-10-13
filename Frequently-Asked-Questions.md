@@ -1,7 +1,7 @@
 ## What Is DockSTARTer ?
 DockSTARTer is a program that starts a bunch of different containers within a common framework to make it easy to install all your favorite apps and tools.
 
-## VPNs
+## What VPN Services are available to use through DockSTARTer?
 At the moment VPN is only available where we have found a easily configured container that runs as its own self contained unit. TransmissionVPN, SabNzbDVPN, DelugeVPN & rTorrentVPN are currently available.
 
 The VPN containers require an adjustment to your host system:
@@ -17,7 +17,7 @@ To check that you have been properly connected to your VPN when torrenting, you 
 * http://www.doileak.com/
 * http://ipmagnet.services.cbcdn.com/
 
-### Using a VPN for Everything?
+### What if I want to use a VPN for _everything_?
 If you require VPN on all connections it is recommended to install OpenVPN as you normally would ( in /etc/openvpn etc etc) and then having the Docker service started and stopped by the up / down scripts.
 
 You can disable auto starting of the containers by disabling the docker service. On Ubuntu, I used 
