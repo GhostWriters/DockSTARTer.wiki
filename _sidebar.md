@@ -1,1 +1,1 @@
-You can find answers to your questions or specifics on applications provided in DockSTARTer here:
+Application Specifics
