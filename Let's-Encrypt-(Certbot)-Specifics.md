@@ -21,6 +21,7 @@ and will enable the service at `portainer.domain.com`
 
 Each time you change a proxy conf file you will need to restart the LetsEncrypt container.
 
+## Part 2
 If you haven't forwarded ports for LE before container was setup, stop container, delete letsencrypt config folder, run DS -g, and you should be good to go.
 
 If you are **not** using subdomains:
