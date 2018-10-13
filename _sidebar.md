@@ -5,4 +5,4 @@
 * [[Duplicati]]
 * [[Let's Encrypt (Certbot)]]
 
-**Frequently Asked Questions**
+** [[Frequently Asked Questions]] **
