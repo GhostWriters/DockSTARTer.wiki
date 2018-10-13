@@ -97,6 +97,3 @@ And then launch with fingers crossed.
 ### Creating network "compose_default" with the default driver ERROR: could not find an available, non-overlapping IPv4 address pool among the defaults to assign to the network
 
 This error can occur if your connected to a VPN while setting up the containers. Simply temporarily disconnect your VPN connection until the containers have been created and then reconnect again.
-
-### PiHole
-If you receive error messages about port conflicts with PiHole and port 53 you may need to edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` and then run `sudo systemctl restart systemd-resolved`
