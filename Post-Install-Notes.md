@@ -18,27 +18,6 @@ For convenience:
 
 **_It should go without saying that you should change these default passwords in your own environment._**
 
-## Let's Encrypt
-If you haven't forwarded ports for LE before container was setup, stop container, delete letsencrypt config folder, run DS -g, and you should be good to go.
-
-If you are **not** using subdomains:
-1. Blank out LETSENCRYPT_SUBDOMAINS in ~/.docker/compose/.env Like so:
-```
-LETSENCRYPT_SUBDOMAINS=
-```
-2. Fill in EMAIL, URL, like so:
-```
-LETSENCRYPT_EMAIL=user@domain.com
-LETSENCRYPT_URL=appropriateaddress.com
-```
-3. `cp organizr.subfolder.conf.sample organizr.subfolder.conf` in ~/.docker/config/letsencrypt/nginx/proxy-confs
-4. Edit ~/.docker/config/letsencrypt/nginx/site-confs/default and comment out the following (As shown):
-```
-#       location / {
-#               try_files $uri $uri/ /index.html /index.php?$args =404;
-#       }
-```
-
 ## Duplicati
 
 If you install Duplicati, you may be wondering what the important folders and files are to backup in case something goes wrong and you want to restore and be back up and running within minutes. Everything regarding DockSTARTer is found in /source like below (You can exclude .git and .github):
