@@ -114,29 +114,6 @@ Upon starting up Plex for the first time, it may be needed to follow these steps
 5. Run `sudo ds -g`
 6. Go back to http://x.x.x.x:32400/web (x.x.x.x being the IP of your Plex server) and you should be able to complete FTS.
 
-### Deluge Reverse Proxy Info
-If you too are running into issues with creating a reverse proxy config for Deluge, this should work. Put this in deluge.subfolder.conf: 
-```
-location /deluge {
-	#auth_request /auth-admin;
-	        proxy_pass http://deluge:8112/; # IP address of the VM host docker is running on
-	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
-	        add_header X-Frame-Options SAMEORIGIN;
-	}
-```
-Then restart your LetsEncrypt Container, and in this case you should be able to access it via https://subdomain.appropriateaddress.com/deluge.
-
-Also to note with Deluge (And other nginx configurations): If you are serving up your environment on a port OTHER than 80, you can use $http_host instead.
-Example:
-```
-location /deluge {
-	#auth_request /auth-admin;
-	        proxy_pass http://deluge:8112/; # IP address of the VM host docker is running on
-	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
-                proxy_set_header X-Forwarded-Host $http_host;
-	}
-```
-
 ## Netdata
 ### Notifications
 Add [health_alarm_notify.conf](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) to your netdata config directory. Populate the notification service(s) you want with login, tokens or similar that is applicable. Instructions found in [health_alarm_notify.conf](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf).
