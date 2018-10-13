@@ -1,5 +1,3 @@
-# Post Installation Information
-
 ## Default URL's for Services:
 For convenience:
 * Duplicati: http://domain.com:8200
@@ -17,17 +15,3 @@ For convenience:
 * Ombi: http://domain.com:3579
 
 **_It should go without saying that you should change these default passwords in your own environment._**
-
-## Pihole
-
-Pihole takes over the local DNS service and may conflict with existing DNS services on your server. Ubuntu 18.04 currently uses systemd-resolv to server DNS and needs to be configured to either give up port 53 or be disabled. In most cases it might be required to set your localhost name in /etc/hosts
-```
-127.0.0.1    machinename.localhost    machinename
-127.0.0.1    domain.com
-```
-
-To stop and disable systemd-resolv:
-```
-sudo systemctl stop system-resolv.service
-sudo systemctl disable system-resolv.service
-```
