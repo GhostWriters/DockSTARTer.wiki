@@ -9,3 +9,6 @@ To stop and disable systemd-resolv:
 sudo systemctl stop system-resolv.service
 sudo systemctl disable system-resolv.service
 ```
+
+### Reported Issues
+If you receive error messages about port conflicts with PiHole and port 53 you may need to edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` and then run `sudo systemctl restart systemd-resolved`
