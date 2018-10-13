@@ -1,1 +1,0 @@
-This page serves as a placeholder for Application Specific Settings
