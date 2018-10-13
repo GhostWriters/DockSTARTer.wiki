@@ -18,12 +18,6 @@ For convenience:
 
 **_It should go without saying that you should change these default passwords in your own environment._**
 
-## Duplicati
-
-If you install Duplicati, you may be wondering what the important folders and files are to backup in case something goes wrong and you want to restore and be back up and running within minutes. Everything regarding DockSTARTer is found in /source like below (You can exclude .git and .github):
-
-![Source Configuration List](https://i.imgur.com/V2pyzW5.png)
-
 ## Pihole
 
 Pihole takes over the local DNS service and may conflict with existing DNS services on your server. Ubuntu 18.04 currently uses systemd-resolv to server DNS and needs to be configured to either give up port 53 or be disabled. In most cases it might be required to set your localhost name in /etc/hosts
