@@ -17,7 +17,7 @@ To check that you have been properly connected to your VPN when torrenting, you 
 * http://www.doileak.com/
 * http://ipmagnet.services.cbcdn.com/
 
-### Using a VPN for Everything ?
+### Using a VPN for Everything?
 If you require VPN on all connections it is recommended to install OpenVPN as you normally would ( in /etc/openvpn etc etc) and then having the Docker service started and stopped by the up / down scripts.
 
 You can disable auto starting of the containers by disabling the docker service. On Ubuntu, I used 
