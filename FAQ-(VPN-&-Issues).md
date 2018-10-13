@@ -98,46 +98,5 @@ And then launch with fingers crossed.
 
 This error can occur if your connected to a VPN while setting up the containers. Simply temporarily disconnect your VPN connection until the containers have been created and then reconnect again.
 
-## Netdata
-### Notifications
-Add [health_alarm_notify.conf](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf) to your netdata config directory. Populate the notification service(s) you want with login, tokens or similar that is applicable. Instructions found in [health_alarm_notify.conf](https://github.com/netdata/netdata/blob/master/conf.d/health_alarm_notify.conf).
-
-Create health.d directory in netdata config directory. Add conf files from [health.d](https://github.com/netdata/netdata/tree/master/conf.d/health.d) for which modules you want alarms. Also note that one can remove specific alarms by commenting them in .conf files.
-
-### Get CPU temp from raspberry pi
-Netdata will not pick up cpu temp per default for raspberry pi. To activate chart for pi cpu temp add a file with name charts.d.conf in netdata config directory and add the following line.
->  sensors=force
-
-### Get data for home assistant
-To identify the correct data group and element to input in netdata home assistant component use http://yournetdataip:19999/api/v1/allmetrics?format=json
-
-### Monitor services with netdata
-Create python.d directory in netdata config directory. Add [httpcheck.conf](https://github.com/netdata/netdata/blob/39385d786d0f2fd1b1aa05b571150f988d895f93/conf.d/python.d/httpcheck.conf) to your python.d directory. Edit according to instructions in file, suggestion is to add after last line in conf file. See example below.
-```
-# This plugin is intended for simple cases. Currently, the accuracy of the response time is low and should be used as reference only.
-
-Hydra:
-    url: 'http://192.168.86.60:5076/nzbhydra/'
-    timeout: 1
-    redirect: no
-    status_accepted:
-        - 200
-    regex: '.*hydra.*'
-
-Ombi:
-    url: 'http://192.168.86.60:3579/ombi/landingpage'
-    timeout: 1
-    redirect: yes
-    status_accepted:
-        - 200
-    regex: '.*ombi.*'
-```
-You will now get charts in netdata for ombi and hydra. Please add your ip and ports accordingly.
-
-To get alarms add [httpcheck.conf](https://github.com/netdata/netdata/blob/master/conf.d/health.d/httpcheck.conf) to your health.d directory. Dont forget to comment the unwanted alarms. Slow response alarm can be quite annoying.
-
-### Netdata badges
-Coming soon.
-
 ### PiHole
 If you receive error messages about port conflicts with PiHole and port 53 you may need to edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` and then run `sudo systemctl restart systemd-resolved`
