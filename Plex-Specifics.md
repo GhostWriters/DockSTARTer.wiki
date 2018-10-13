@@ -1,5 +1,5 @@
 ### Plex is telling me to login and then not directing me to the server I just set up, why?
-Upon starting up Plex for the first time, it may be needed to follow these steps:
+Upon starting up Plex for the first time, it's very likely you'll need to follow these steps:
 > **NOTE - You have 5 minutes from the time you generate your Claim Token to get Plex back up and running, so you may need to work fast!)**
 1. Grab your Plex Claim Token from here: https://www.plex.tv/claim 
 2. Edit ~/.docker/compose/.env
