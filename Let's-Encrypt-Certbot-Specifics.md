@@ -19,3 +19,24 @@ mv /.docker/config/letsencrypt/nginx/proxy-conf/portainer.subdomain.conf.sample 
 and will enable the service at `portainer.domain.com`
 
 Each time you change a proxy conf file you will need to restart the LetsEncrypt container.
+
+## Let's Encrypt
+If you haven't forwarded ports for LE before container was setup, stop container, delete letsencrypt config folder, run DS -g, and you should be good to go.
+
+If you are **not** using subdomains:
+1. Blank out LETSENCRYPT_SUBDOMAINS in ~/.docker/compose/.env Like so:
+```
+LETSENCRYPT_SUBDOMAINS=
+```
+2. Fill in EMAIL, URL, like so:
+```
+LETSENCRYPT_EMAIL=user@domain.com
+LETSENCRYPT_URL=appropriateaddress.com
+```
+3. `cp organizr.subfolder.conf.sample organizr.subfolder.conf` in ~/.docker/config/letsencrypt/nginx/proxy-confs
+4. Edit ~/.docker/config/letsencrypt/nginx/site-confs/default and comment out the following (As shown):
+```
+#       location / {
+#               try_files $uri $uri/ /index.html /index.php?$args =404;
+#       }
+```
