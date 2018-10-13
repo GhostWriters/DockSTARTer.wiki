@@ -40,3 +40,6 @@ LETSENCRYPT_URL=appropriateaddress.com
 #               try_files $uri $uri/ /index.html /index.php?$args =404;
 #       }
 ```
+
+## Why does my LetsEncrypt proxy configuration for (insert app here) say one port, but I have to access it with another port?
+Generally speaking, your configuration _does_ point to the port you specify, which is correct. DockSTARTer sets your app to 8080 on your internal network, but docker has a docker network as well. On _that_ network your app runs on the default port for the app! That is how containers like LetsEncrypt and Organizr (For example) communicate.
