@@ -1,2 +1,2 @@
 **Application Specifics**
-* [[Netdata Specifics]]
+* [[Netdata]]
