@@ -43,3 +43,26 @@ LETSENCRYPT_URL=appropriateaddress.com
 
 ## Why does my LetsEncrypt proxy configuration for (insert app here) say one port, but I have to access it with another port?
 Generally speaking, your configuration _does_ point to the port you specify, which is correct. DockSTARTer sets your app to 8080 on your internal network, but docker has a docker network as well. On _that_ network your app runs on the default port for the app! That is how containers like LetsEncrypt and Organizr (For example) communicate.
+
+### Deluge Reverse Proxy Info
+If you too are running into issues with creating a reverse proxy config for Deluge, this should work. Put this in deluge.subfolder.conf: 
+```
+location /deluge {
+	#auth_request /auth-admin;
+	        proxy_pass http://deluge:8112/; # IP address of the VM host docker is running on
+	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
+	        add_header X-Frame-Options SAMEORIGIN;
+	}
+```
+Then restart your LetsEncrypt Container, and in this case you should be able to access it via https://subdomain.appropriateaddress.com/deluge.
+
+Also to note with Deluge (And other nginx configurations): If you are serving up your environment on a port OTHER than 80, you can use $http_host instead.
+Example:
+```
+location /deluge {
+	#auth_request /auth-admin;
+	        proxy_pass http://deluge:8112/; # IP address of the VM host docker is running on
+	        proxy_set_header X-Deluge-Base "/deluge/"; # Make SURE to include trailing slash here
+                proxy_set_header X-Forwarded-Host $http_host;
+	}
+```
