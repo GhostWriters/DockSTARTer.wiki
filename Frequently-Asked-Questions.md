@@ -90,9 +90,6 @@ After that try the generator again
 ```
 sudo ds -g
 ```
-And then launch with fingers crossed.
-
-`sudo docker-compose up -d`
 
 ### Creating network "compose_default" with the default driver ERROR: could not find an available, non-overlapping IPv4 address pool among the defaults to assign to the network
 
