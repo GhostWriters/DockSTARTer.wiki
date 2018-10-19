@@ -76,7 +76,7 @@ They are installed by default and the below blurbs from their official documenta
 
 In short, Watchtower keeps your Containers up to date (at 4am) and Portainer gives you a WebGUI for starting and stopping Containers. Have a look, at `www.appropriateaddress.com:9000` .
 
-## Reported Issues (incomplete :( )
+## Reported Issues
 ### "chmod: cannot access '/usr/local/bin/docker-compose': No such file or directory"
 A user of [HypriotOS](https://blog.hypriot.com/about/#hypriotos:6083a88ee3411b0d17ce02d738f69d47) on a Armv7 system reported the above error. Hypriot has Docker pre-installed and the standard install script doesn't work.
 
