@@ -8,7 +8,6 @@ You would want to put this in your docker-compose.override.yml (For Discord/Slac
       - WATCHTOWER_NOTIFICATIONS=slack
       - WATCHTOWER_NOTIFICATION_SLACK_HOOK_URL="https://url.discord.com/slack"
       - WATCHTOWER_NOTIFICATION_SLACK_IDENTIFIER=watchtower-server-1
-
 ```
 This is what you **could have had** in your override **previously**:
 ```
