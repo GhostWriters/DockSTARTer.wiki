@@ -4,6 +4,7 @@
 * [[Plex]]
 * [[Duplicati]]
 * [[Let's Encrypt (Certbot)]]
+* [[Watchtower]]
 
 **Videos/Walkthroughs**
 * [Getting Started](https://www.youtube.com/watch?v=6pkbS07CAnU&t=)
