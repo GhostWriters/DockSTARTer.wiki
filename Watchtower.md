@@ -25,7 +25,7 @@ services:
       hostname: newhostname
     watchtower:
       environment:
-      - WATCHTOWER_NOTIFICATIONS=slack \
-      - WATCHTOWER_NOTIFICATION_SLACK_HOOK_URL="https://url.discord.com/slack" \
-      - WATCHTOWER_NOTIFICATION_SLACK_IDENTIFIER=watchtower-server-1 \
+      - WATCHTOWER_NOTIFICATIONS=slack
+      - WATCHTOWER_NOTIFICATION_SLACK_HOOK_URL="https://url.discord.com/slack"
+      - WATCHTOWER_NOTIFICATION_SLACK_IDENTIFIER=watchtower-server-1
 ```
