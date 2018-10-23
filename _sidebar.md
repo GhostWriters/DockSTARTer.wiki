@@ -1,5 +1,5 @@
 **Application Specifics**
-* [[AirDC++]]
+* [[AirDCpp]]
 * [[Duplicati]]
 * [[Let's Encrypt (Certbot)]]
 * [[Netdata]]
