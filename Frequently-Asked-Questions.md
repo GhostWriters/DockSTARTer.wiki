@@ -94,3 +94,16 @@ sudo ds -g
 ### Creating network "compose_default" with the default driver ERROR: could not find an available, non-overlapping IPv4 address pool among the defaults to assign to the network
 
 This error can occur if your connected to a VPN while setting up the containers. Simply temporarily disconnect your VPN connection until the containers have been created and then reconnect again.
+
+
+### Starting conttainers and getting the following or a similar error message: "listen udp 0.0.0.0:5353: bind: address already in use"
+As you could probably guess this means an application (most likely plex) is trying to use a port that is already in use.
+You can check which application it is with:
+```
+sudo lsof -i :<myport>
+```
+So in this example it would be:
+```
+sudo lsof -i :5353
+```
+which will show you that Google Chrome is using the port you need. In this case you could just close Chrome, but there may be applications you need to uninstall for this to work properly.
