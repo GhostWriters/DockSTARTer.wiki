@@ -1,6 +1,6 @@
 By default, netdata will pull from a UID for the container itself to display in the list of netdata servers you have, so you would see something like '0f2342dac'. To define this and make it more readable/recognizable for you (In case you have multiple netdata servers):
 1. Stop the netdata container.
-2. Create this file: [~/.docker/compose/.apps/netdata/netdata.override.yml](https://gist.github.com/nemchik/ec4615bad7b9b53ef35c2fafcd07327b) and change `${HOSTNAME}` to `your.appropriateaddress.com`.
+2. Edit or Create this file: [~/.docker/compose/docker-compose.override.yml](https://gist.github.com/nemchik/ec4615bad7b9b53ef35c2fafcd07327b) and change `${HOSTNAME}` to `your.appropriateaddress.com`.
 3. Once this is done, re-run `sudo ds -g`
 
 For Reverse Proxy configuration, we'll use this template from guys who already thought of this at [organizrTools](https://github.com/organizrTools). 
