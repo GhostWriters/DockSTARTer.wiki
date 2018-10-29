@@ -48,7 +48,7 @@ fi
 * If you make changes to the `.env`ironment file, you will need to run the generator again. If you stop the OpenVPN service, thereby stopping Docker, the generation might not work. Start your OpenVPN service and run the generation again if it didn't work.
 ```
 cd ~/.docker/compose
-sudo ds -g
+sudo ds -c
 
 ```
 
@@ -94,7 +94,7 @@ sudo pip install docker-compose
 ```
 After that try the generator again
 ```
-sudo ds -g
+sudo ds -c
 ```
 
 ### Creating network "compose_default" with the default driver ERROR: could not find an available, non-overlapping IPv4 address pool among the defaults to assign to the network
