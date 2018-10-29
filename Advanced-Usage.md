@@ -19,7 +19,7 @@ When the script finishes it will prompt you to reboot.
 
 #### Run the generator
 ```
-sudo ds -g
+sudo ds -c
 ```
 This script verifies the dependencies above and installs or updates them as needed, then creates a file `~/.docker/compose/docker-compose.yml` based on the variables you configured in your `.env` file. The generator script will prompt to run your selected containers after creating the file.
 
