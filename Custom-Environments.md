@@ -1,7 +1,7 @@
 # Changing an Environment Variable in _docker-compose.yml_
 ## Adding or Editing Environment Variables
 1. Do not change the _docker-compose.yml_
-    * `sudo ds -g` overwrites _docker-compose.yml_ and any time you run `sudo ds -u` it overwrites all yml files in the .apps folder unless it's _*.override.yml_
+    * `sudo ds -c` overwrites _docker-compose.yml_ and any time you run `sudo ds -u` it overwrites all yml files in the .apps folder unless it's _*.override.yml_
 2. Copy _docker-compose.yml_ to _docker-compose.override.yml_
     * Copy only the services you need or adding to _docker-compose.override.yml_
 4. Change environment variables that fit your needs
