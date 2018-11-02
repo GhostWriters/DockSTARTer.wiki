@@ -1,3 +1,5 @@
+[Migrating from native installs?](https://github.com/GhostWriters/DockSTARTer/wiki/Migration)
+
 **Application Specifics**
 * [[AirDCpp]]
 * [[Duplicati]]
