@@ -10,5 +10,19 @@ sudo systemctl stop system-resolv.service
 sudo systemctl disable system-resolv.service
 ```
 
+To stop and disable systemd-resolved on Ubuntu 18.04.1:
+```
+$ lsb_release -d
+Description:    Ubuntu 18.04.1 LTS
+$ sudo lsof -i :53
+COMMAND    PID            USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
+systemd-r 1049 systemd-resolve   12u  IPv4  32817      0t0  UDP localhost:domain 
+systemd-r 1049 systemd-resolve   13u  IPv4  32818      0t0  TCP localhost:domain (LISTEN)
+$
+sudo systemctl disable systemd-resolved.service
+sudo systemctl stop systemd-resolved.service
+```
+
+
 ### Reported Issues
 If you receive error messages about port conflicts with Pi-Hole and port 53 you may need to edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` and then run `sudo systemctl restart systemd-resolved`
