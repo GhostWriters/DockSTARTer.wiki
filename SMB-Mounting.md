@@ -16,3 +16,10 @@ And to make sure that sticks, you're going to put this entry in your `/etc/fstab
 `//IP.Of.Your.NAShere/Downloads /mnt/downloads cifs uid=1000,gid=1000,credentials=/home/YourLinuxUsername/.mount-creds,rw,vers=3.0`
 
 You should be able to reboot to test the mount, but you should now be able to `ls -al /mnt/Downloads` (in my example) and see the files in your Shared Downloads folder!
+
+## OpLock issues
+If you have containers that lock the drive and fail to unlock, you can deny the granting of opportunistic locks by setting the following registry entry:
+```
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\mrxsmb
+EnableOplocks REG_DWORD 0
+```
