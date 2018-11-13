@@ -21,5 +21,6 @@ You should be able to reboot to test the mount, but you should now be able to `l
 If you have containers that lock the drive and fail to unlock, you can deny the granting of opportunistic locks by setting the following registry entry:
 ```
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\mrxsmb
-EnableOplocks REG_DWORD 1
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\mrxsmb20
+EnableOplocks REG_DWORD 0
 ```
