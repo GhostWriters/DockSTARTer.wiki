@@ -1,4 +1,5 @@
 [How to Migrate to DS](https://github.com/GhostWriters/DockSTARTer/wiki/Migration)
+[[Frequently Asked Questions]]
 
 **Application Specifics**
 * [[AirDCpp]]
@@ -16,9 +17,6 @@
 
 **Videos/Walkthroughs**
 * [Video - Getting Started](https://www.youtube.com/watch?v=6pkbS07CAnU&t=)
-
-
-[[Frequently Asked Questions]]
 
 **Other Pages**
 * [[Advanced Usage]]
