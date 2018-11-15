@@ -25,7 +25,6 @@
 * [[Available Applications]]
 * [[Backups]]
 * [[Custom Environments]]
-* [FAQ](https://github.com/GhostWriters/DockSTARTer/wiki/Frequently-Asked-Questions)
 * [[Overrides]]
 * [[Setting Up a Domain]]
 * [[Technical Info]]
