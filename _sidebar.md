@@ -2,6 +2,7 @@
 
 **Application Specifics**
 * [[AirDCpp]]
+* [[ddclient]]
 * [[Duplicati]]
 * [[Let's Encrypt (Certbot)]]
 * [[Netdata]]
@@ -19,3 +20,12 @@
 
 [[Frequently Asked Questions]]
 
+**Other Pages**
+* [[Advanced Usage]]
+* [[Available Applications]]
+* [[Backups]]
+* [[Custom Environments]]
+* [FAQ](https://github.com/GhostWriters/DockSTARTer/wiki/Frequently-Asked-Questions)
+* [[Overrides]]
+* [[Setting Up a Domain]]
+* [[Technical Info]]
