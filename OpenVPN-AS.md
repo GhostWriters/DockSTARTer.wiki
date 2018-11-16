@@ -14,7 +14,8 @@ The "admin" account is a system (PAM) account and after container update or recr
 Make sure to change Hostname or IP Address to your public IP or public DNS name.  It defaults to the docker internal IP.  Also, and I think this goes without saying, make sure to forward the correct ports on your firewall to your host IP.
 
 ## LetsEncrypt Subdomain Config
-`# make sure that your dns has a cname set for openvpn-as
+
+# make sure that your dns has a cname set for openvpn-as
 
 server {
     listen 443 ssl;
@@ -43,4 +44,3 @@ server {
         proxy_pass https://$upstream_vpn:943;
     }
 }
-`
