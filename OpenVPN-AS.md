@@ -1,3 +1,5 @@
+Information pulled from [Docker Hub](https://hub.docker.com/r/linuxserver/openvpn-as/) and edited for relevance.
+
 ## Setting up the application
 
 The admin interface is available at https://<ip>:943/admin with a default user/password of admin/password
@@ -15,32 +17,4 @@ Make sure to change Hostname or IP Address to your public IP or public DNS name.
 
 ## LetsEncrypt Subdomain Config
 
-> # make sure that your dns has a cname set for openvpn-as
-
-> server {
->     listen 443 ssl;
-
->     server_name vpn.*;
-
->     include /config/nginx/ssl.conf;
-
->     client_max_body_size 0;
->     
->     # enable for ldap auth, fill in ldap details in ldap.conf 
->     #include /config/nginx/ldap.conf;
-
->     location / {
->         # enable the next two lines for http auth
->         #auth_basic "Restricted";
->         #auth_basic_user_file /config/nginx/.htpasswd;
-
->         # enable the next two lines for ldap auth
->         #auth_request /auth;
->         #error_page 401 =200 /login;
-
->         include /config/nginx/proxy.conf;
->         resolver 127.0.0.11 valid=30s;
->         set $upstream_vpn openvpnas;
->         proxy_pass https://$upstream_vpn:943;
->     }
-> }
+[Sample LetsEncrypt Config Here](https://pastebin.com/kMQ7f70f)
