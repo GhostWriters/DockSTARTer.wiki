@@ -43,7 +43,7 @@ In the following table you can see on each column the different steps of the rot
 
 To save more disk space, `rsync` will make hard links for each file of `<appname>.001` that already existed in `<appname>.002` with identical content, timestamps and ownerships.
 
-#Deleting backups
+# Deleting backups
 
 Backups created by DockSTARTer will be protected with a special attribute called `immutable` that makes the backups read only to all users including root. This is done to protect your backups from accidental deletion. Backups will be rotated through retention as described above because the backup script handles the immutable attribute. If you need to delete a backup manually you will first need to remove the immutable attribute from the folder using `sudo chattr -R -i /path/to/backup/<appname>.###`
 
