@@ -8,6 +8,7 @@
 * [[Duplicati]]
 * [[Let's Encrypt (Certbot)]]
 * [[Netdata]]
+* [[NextCloud]]
 * [[Pi‐hole]]
 * [[Plex]]
 * [[Portainer]]
