@@ -9,6 +9,25 @@ Max: Backs up your .env file and any config folder found in your DOCKERCONFDIR. 
 Med and Max also support pre/post commands in between each app (so you could disable uptime monitors for example)
 Min, Med, and Max support pre/post commands for the entire run. These commands can be set in `.env`
 
+Quote from our Discord server:
+> Min only backs up .env (no need to stop anything)
+
+> Med backs up enabled app configs without stopping containers. The biggest concern would be database files. The rest generally won't be locked.
+
+> Max backs up each folder in your config folder even if there's no enabled app for that folder, and it stops each app before performing the backup and starts the app after the backup completes. Each app is only stopped during it's own backup and started before the next apps backup begins, and only started if it was running before the backup process started.
+So basically:
+
+```
+Stop radarr
+Backup radarr
+Start radarr
+Stop sonarr
+Backup sonarr
+Start sonarr
+```
+
+> And if you had a config for an app you disabled it'll still backup that config but won't start the app after the backup (because the app wasn't running)
+
 # Scheduling backups
 
 It is recommended to setup a cron job using `sudo crontab -e` and adding a line like
