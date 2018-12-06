@@ -14,4 +14,4 @@ Replace `host` with your DNS or IP-address of your Docker host.
 * `\\host\TV`
 
 #### Mounting Windows share in Linux
-See [SMB Mounting](https://github.com/GhostWriters/DockSTARTer/wiki/SMB-Mounting).
+See [[SMB Mounting]].
