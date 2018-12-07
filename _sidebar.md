@@ -24,7 +24,6 @@
 * [[Advanced Usage]]
 * [[Available Applications]]
 * [[Backups]]
-* [[Custom Environments]]
 * [[Overrides]]
 * [[Setting Up a Domain]]
 * [[Technical Info]]
