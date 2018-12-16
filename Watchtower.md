@@ -7,7 +7,7 @@ For Discord/Slack:
   watchtower:
     environment:
       - WATCHTOWER_NOTIFICATIONS=slack
-      - WATCHTOWER_NOTIFICATION_SLACK_HOOK_URL="https://url.discord.com/slack"
+      - WATCHTOWER_NOTIFICATION_SLACK_HOOK_URL=https://url.discord.com/slack
       - WATCHTOWER_NOTIFICATION_SLACK_IDENTIFIER=watchtower-server-1
 ```
 For E-Mail:
@@ -38,6 +38,6 @@ services:
   watchtower:
     environment:
       - WATCHTOWER_NOTIFICATIONS=slack
-      - WATCHTOWER_NOTIFICATION_SLACK_HOOK_URL="https://url.discord.com/slack"
+      - WATCHTOWER_NOTIFICATION_SLACK_HOOK_URL=https://url.discord.com/slack
       - WATCHTOWER_NOTIFICATION_SLACK_IDENTIFIER=watchtower-server-1
 ```
