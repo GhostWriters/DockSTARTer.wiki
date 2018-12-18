@@ -12,6 +12,7 @@
 * [[Pi‐hole]]
 * [[Plex]]
 * [[Portainer]]
+* [[Samba]]
 * [[Watchtower]]
 
 **Various Topics**
