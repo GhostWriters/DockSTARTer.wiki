@@ -1,6 +1,6 @@
 **This application is awaiting implementation [acceptance test](https://github.com/GhostWriters/DockSTARTer/pull/419)**
-
-Samba is using the `SMB` protocol to share Linux mounts, which are accessible and mountable on a Windows host.
+### Description
+Samba is using the `SMB` protocol to share Linux mounts, which then are accessible and mountable on e.g. a Windows computer.
 
 By default, Samba will share all media directories and Docker config directory over SMB on the host. These shares are protected with username `DockSTARTer` and password `DockSTARTer`. 
 
@@ -49,5 +49,6 @@ sudo docker run -it --name smb -p 139:139 -p 445:445 \
     -s "TV;/data/tv;yes;no;no;${SAMBA_USERNAME}"
 ```
 
+### Related
 #### Mounting Windows share in Linux
 See [[SMB Mounting]].
