@@ -28,3 +28,7 @@ EnableOplocks REG_DWORD 0
 
 # Windows Host
 `net use Z: \\host\Downloads`
+
+### Related
+#### Start a Samba server
+See [[Samba]].
