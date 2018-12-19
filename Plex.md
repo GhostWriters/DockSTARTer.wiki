@@ -8,3 +8,5 @@ Upon starting up Plex for the first time, it's very likely you'll need to follow
 5. Set PLEX_CLAIM=    to use the claim token you generated from the link.
 6. Run `sudo ds -c up`
 7. Go back to http://x.x.x.x:32400/web (x.x.x.x being the IP of your Plex server) and you should be able to complete FTS.
+
+If the above does not work repeat the steps a second time but also in your `.env` set `PLEX_NETWORK_MODE=host`. After claiming your server set `PLEX_NETWORK_MODE=` (back to blank).
