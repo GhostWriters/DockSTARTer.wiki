@@ -17,6 +17,7 @@
 
 **Various Topics**
 * [[SMB Mounting]]
+* [[VPN Information]]
 
 **Videos/Walkthroughs**
 * [Video - Getting Started](https://www.youtube.com/watch?v=6pkbS07CAnU)
