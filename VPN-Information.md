@@ -13,6 +13,7 @@ To check that you have been properly connected to your VPN when torrenting, you 
 * https://torguard.net/checkmytorrentipaddress.php
 * http://www.doileak.com/
 * http://ipmagnet.services.cbcdn.com/
+* http://test.torrentprivacy.com/
 
 ### What if I want to use a VPN for _everything_?
 If you require VPN on all connections it is recommended to install OpenVPN as you normally would ( in /etc/openvpn etc etc) and then having the Docker service started and stopped by the up / down scripts.
