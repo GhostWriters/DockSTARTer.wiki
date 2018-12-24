@@ -49,3 +49,8 @@ cd ~/.docker/compose
 sudo ds -c
 
 ```
+For PIA VPN Configuration:
+These pages come in handy - 
+* https://github.com/haugene/docker-transmission-openvpn/blob/master/README.md#network-configuration-options
+
+If you run into slow VPN issues, it may be the container is using a default .ovpn config. So you'd use something like this in a [Override](https://github.com/GhostWriters/DockSTARTer/wiki/Overrides): `OPENVPN_CONFIG=UK Southampton` depending on your region/location.
