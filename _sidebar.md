@@ -6,6 +6,7 @@
 * [[AirDCpp]]
 * [[ddclient]]
 * [[Duplicati]]
+* [[Home Assistant]]
 * [[Let's Encrypt (Certbot)]]
 * [[Netdata]]
 * [[NextCloud]]
