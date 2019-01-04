@@ -1,6 +1,6 @@
 # Creating backups
 
-DockSTARTer menu has an option for `Backup Config`, or you can use `sudo ds -b <min/med/max>` to create backups.
+DockSTARTer menu has an option for `Backup Config`, or you can use one of `sudo ds -b min` / `sudo ds -b med` / `sudo ds -b max` to create backups.
 ```
 Min: Backs up your .env file
 Med: Backs up your .env file and the config folder for any enabled app
@@ -32,7 +32,15 @@ Start sonarr
 
 It is recommended to setup a cron job using `sudo crontab -e` and adding a line like
 ```
-0 2 * * * /home/<USER>/.docker/main.sh -b <min/med/max>
+0 2 * * * /home/<USER>/.docker/main.sh -b min
+```
+or
+```
+0 2 * * * /home/<USER>/.docker/main.sh -b med
+```
+or
+```
+0 2 * * * /home/<USER>/.docker/main.sh -b max
 ```
 Which would make a daily backup at 2 AM.
 
