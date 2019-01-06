@@ -10,3 +10,8 @@ Upon starting up Plex for the first time, it's very likely you'll need to follow
 7. Go back to http://x.x.x.x:32400/web (x.x.x.x being the IP of your Plex server) and you should be able to complete FTS.
 
 If the above does not work repeat the steps a second time but also with step 4 in your `.env` set `PLEX_NETWORK_MODE=host`. After claiming your server set `PLEX_NETWORK_MODE=` (back to blank).
+
+### Everything's gone to crap, and I need to re-make my server. What do I do?
+Thankfully, some of this information is well documented (but not easily found) over on Plex's website here!
+1. Moving an installation to another system: https://support.plex.tv/articles/201370363-move-an-install-to-another-system/
+2. Where is the Plex Media Server data directory? https://support.plex.tv/articles/202915258-where-is-the-plex-media-server-data-directory-located/
