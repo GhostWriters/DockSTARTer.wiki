@@ -8,7 +8,7 @@ echo "tun" | sudo tee /etc/modules-load.d/tun.conf
 sudo reboot
 ```
 
-To check that you have been properly connected to your VPN when torrenting, you can use one of the below tools
+## How can I check if my VPN is working?
 
 * https://torguard.net/checkmytorrentipaddress.php
 * http://www.doileak.com/
