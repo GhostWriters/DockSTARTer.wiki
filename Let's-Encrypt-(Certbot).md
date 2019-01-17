@@ -9,13 +9,13 @@ There are a number of sample proxy configuration files found in `.docker/config/
 
 Subfolder Example:
 ```
-mv .docker/config/letsencrypt/nginx/proxy-confs/portainer.subfolder.conf.sample .docker/config/letsencrypt/nginx/proxy-confs/portainer.subfolder.conf
+cp ~/.docker/config/letsencrypt/nginx/proxy-confs/portainer.subfolder.conf.sample ~/.docker/config/letsencrypt/nginx/proxy-confs/portainer.subfolder.conf
 ```
 This will make Portainer available at `domain.com/portainer`
 
 Subdomain Example:
 ```
-mv .docker/config/letsencrypt/nginx/proxy-confs/portainer.subdomain.conf.sample .docker/config/letsencrypt/nginx/proxy-confs/portainer.subdomain.conf
+cp ~/.docker/config/letsencrypt/nginx/proxy-confs/portainer.subdomain.conf.sample ~/.docker/config/letsencrypt/nginx/proxy-confs/portainer.subdomain.conf
 ```
 and will enable the service at `portainer.domain.com`
 
