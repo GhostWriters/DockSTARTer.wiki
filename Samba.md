@@ -1,4 +1,3 @@
-**This application is awaiting implementation [acceptance test](https://github.com/GhostWriters/DockSTARTer/pull/419)**
 ### Description
 Samba is using the `SMB` protocol to share Linux mounts, which then are accessible and mountable on e.g. a Windows computer.
 
