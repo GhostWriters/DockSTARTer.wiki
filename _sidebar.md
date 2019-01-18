@@ -10,6 +10,7 @@
 * [[Let's Encrypt (Certbot)]]
 * [[Netdata]]
 * [[NextCloud]]
+* [[Ouroboros]]
 * [[Pi‐hole]]
 * [[Plex]]
 * [[Portainer]]
