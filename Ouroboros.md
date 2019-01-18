@@ -8,6 +8,13 @@ For Discord/Slack:
   ouroboros:
     environment:
       - WEBHOOK_URLS=https://hooks.slack.com/something
+```
+
+or
+
+```yaml
+  ouroboros:
+    environment:
       - WEBHOOK_URLS=https://discordapp.com/api/webhooks/something
 ```
 
