@@ -50,6 +50,8 @@ cd ~/.docker/compose
 sudo ds -c
 
 ```
+
+## PIA with Transmission
 For PIA VPN Configuration:
 These pages come in handy - 
 * https://github.com/haugene/docker-transmission-openvpn/blob/master/README.md#network-configuration-options
