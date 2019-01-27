@@ -6,8 +6,6 @@ DockSTARTer is a program that starts a bunch of different containers within a co
 ### Supported Operating Systems
 We imagine DockSTARTer will behave nicely on any systems supported by the https://get.docker.com/ script. Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
 
-A user reported issues installing on HypriotOS, a Debian based distro for ARM devices that has Docker included. It's installation of Docker was non standard and did not play nice. It was resolved [here](#chmod-cannot-access-usrlocalbindocker-compose-no-such-file-or-directory) but personally I would recommend using a more vanilla distro.
-
 ### Supported Hardware
 Raspberry Pi or better? ARM architecture will be limited compared to x86_64 as far as app selection.
 ### Windows Support?
@@ -32,24 +30,9 @@ You can see the (quite helpful) logs of each container with a Quick action in Po
 
 
 ## Reported Issues
-### "chmod: cannot access '/usr/local/bin/docker-compose': No such file or directory"
-A user of [HypriotOS](https://blog.hypriot.com/about/#hypriotos:6083a88ee3411b0d17ce02d738f69d47) on a Armv7 system reported the above error. Hypriot has Docker pre-installed and the standard install script doesn't work.
-
-The immediate fix is the following 
-```
-sudo apt-get remove docker-compose
-sudo apt-get install python-pip
-sudo pip install docker-compose
-```
-After that try the generator again
-```
-sudo ds -c
-```
-
 ### Creating network "compose_default" with the default driver ERROR: could not find an available, non-overlapping IPv4 address pool among the defaults to assign to the network
 
 This error can occur if your connected to a VPN while setting up the containers. Simply temporarily disconnect your VPN connection until the containers have been created and then reconnect again.
-
 
 ### Starting containers and getting the following or a similar error message: "listen udp 0.0.0.0:5353: bind: address already in use"
 As you could probably guess this means an application (most likely plex) is trying to use a port that is already in use.
