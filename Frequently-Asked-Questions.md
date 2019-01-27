@@ -4,11 +4,9 @@ DockSTARTer is a program that starts a bunch of different containers within a co
 
 ## System Requirements
 ### Supported Operating Systems
-We imagine DockSTARTer will behave nicely on any of the systems mentioned in the "support map" section near the top [here](https://get.docker.com/). Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
+We imagine DockSTARTer will behave nicely on any systems supported by the https://get.docker.com/ script. Your experiences with individual containers may vary though based primarily on the availability of the container for your hardware architecture.
 
 A user reported issues installing on HypriotOS, a Debian based distro for ARM devices that has Docker included. It's installation of Docker was non standard and did not play nice. It was resolved [here](https://github.com/GhostWriters/DockSTARTer/wiki/FAQ-(VPN-&-Issues)#chmod-cannot-access-usrlocalbindocker-compose-no-such-file-or-directory) but personally I would recommend using a more vanilla distro.
-
-In Raspbian, it may be necessary to set the absolute path for your configuration in the `.env`. If you don't know what that means, don't worry, it's covered in Getting Started, in this Wiki.
 
 ### Supported Hardware
 Raspberry Pi or better? ARM architecture will be limited compared to x86_64 as far as app selection.
@@ -17,15 +15,16 @@ Have you considered a Virtual Machine? Windows 8.1 has VM support built in. This
 
 [Read this guide here](https://www.windowscentral.com/how-run-linux-distros-windows-10-using-hyper-v) to get up and running with Linux essentially running as a app within Windows. Just remember to get the server ISO, Linux is generally pretty lean but an idle fresh install of Ubuntu (server) uses less than 200mb of memory and about 5gb minimum storage.
 
-## WatchTower and Portainer: I didn't select them but they installed anyway?
+## Ouroboros and Portainer: I didn't select them but they installed anyway?
 They are installed by default and the below blurbs from their official documentation should explain why but you can disable either or both of them if you want. 
 
-> [Watchtower](https://hub.docker.com/r/v2tec/watchtower/) is an application that will monitor your running Docker containers and watch for changes to the images that those containers were originally started from. If watchtower detects that an image has changed, it will automatically restart the container using the new image.
+> [Ouroboros](https://hub.docker.com/r/pyouroboros/ouroboros/) will monitor (all or specified) running docker containers and update them to the (latest or tagged) available image in the remote registry.
 
 > [Portainer](https://hub.docker.com/r/portainer/portainer/) allows you to manage your Docker stacks, containers, images, volumes, networks and more! It is compatible with the standalone Docker engine and with Docker Swarm.
 
-In short, Watchtower keeps your Containers up to date (at 4am) and Portainer gives you a WebGUI for starting and stopping Containers. Have a look, at `www.appropriateaddress.com:9000` .
+In short, Ouroboros keeps your Containers up to date and Portainer gives you a WebGUI for starting and stopping Containers. Have a look, at `www.appropriateaddress.com:9000` .
 
+DockSTARTer previously enabled Watchtower by default before Ouroboros. The two do almost the same thing, but Ouroboros has more options.
 
 ## General troubleshooting help
 You can see the (quite helpful) logs of each container with a Quick action in Portainer:
