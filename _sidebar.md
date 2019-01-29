@@ -8,6 +8,7 @@
 * [[Duplicati]]
 * [[Home Assistant]]
 * [[Let's Encrypt (Certbot)]]
+* [[Logarr]
 * [[Netdata]]
 * [[NextCloud]]
 * [[Ouroboros]]
