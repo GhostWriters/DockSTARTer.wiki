@@ -1,5 +1,9 @@
 Pi-hole takes over the local DNS service and may conflict with existing DNS services on your server. Ubuntu 18.04 currently uses systemd-resolv to server DNS and needs to be configured to either give up port 53 or be disabled. 
 
+## Netplan setup
+
+On Ubuntu 18.04 and newer you will have `netplan` controlling your network and should see https://netplan.io/ for examples on how to configure it. You need to set your nameserver to use your LAN's DNS or a public DNS such as `1.1.1.1` before proceeding with any instructions below.
+
 ## Stop systemd-resolv from listening on port 53
 
 Edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` (make sure it is not commented out with a `#` at the beginning of the line) and then run `sudo systemctl restart systemd-resolved`
