@@ -6,7 +6,7 @@ Edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` (make sure it is 
 
 If that does not work you can try the following:
 
-## Stop and disable systemd-resolv
+## Stop and disable systemd-resolv (only if the above does not work)
 ```
 sudo systemctl stop systemd-resolv.service
 sudo systemctl disable systemd-resolv.service
@@ -14,7 +14,7 @@ sudo systemctl disable systemd-resolv.service
 
 ## Name resolution for localhost
 
-In most cases it might be required to set your localhost name in /etc/hosts
+In most cases it might be required to set your localhost name in `/etc/hosts`
 ```
 127.0.0.1    machinename.localhost    machinename
 127.0.0.1    domain.com
