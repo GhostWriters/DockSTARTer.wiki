@@ -46,3 +46,23 @@ LETSENCRYPT_URL=appropriateaddress.com
 
 ## Why does my LetsEncrypt proxy configuration for (insert app here) say one port, but I have to access it with another port?
 Generally speaking, your configuration _does_ point to the port you specify, which is correct. DockSTARTer sets your app to 8080 on your internal network, but docker has a docker network as well. On _that_ network your app runs on the default port for the app! That is how containers like LetsEncrypt and Organizr (For example) communicate.
+
+## How do i automatically make http calls to https for letsencrypt?
+
+This change will make it so that if you type http://blahblah it will redirect to https://blahblah
+
+1. Edit /config/nginx/site-confs/default
+
+2. Change this line
+
+## How do i redirect the main page to organizr?
+
+If you want https://mydomain.duckdns.org to load organizr you can do the following.
+
+1. Goto ~.docker/config/letsencrypt/www
+2. Replace index.html with index.php
+3. Edit index.php and replace it with the following single line
+```
+<?php header("Location: https://organizr.mydomain.duckdns.org"); ?>
+```
+4. Restart the letsencrypt container
