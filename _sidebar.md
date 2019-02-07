@@ -5,6 +5,7 @@
 **Application Specifics**
 * [[AirDCpp]]
 * [[ddclient]]
+* [[DelugeVPN]]
 * [[Duplicati]]
 * [[Home Assistant]]
 * [[Let's Encrypt (Certbot)]]
