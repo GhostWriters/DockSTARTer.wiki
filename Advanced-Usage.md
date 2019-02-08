@@ -69,5 +69,5 @@ Navigate through the file and locate the `APPNAME_ENABLED` variables for the app
 You may also need to fill in or adjust any other variables prefixed with the `APPNAME_` that you're enabling.
 
 * This is the best place to change your default ports.
-* Please note, Portainer and WatchTower are enabled by default. [Portainer](https://hub.docker.com/r/portainer/portainer/) provides a snazzy management interface at `your.ip.address:9000` and [Ouroboros](https://hub.docker.com/r/pyouroboros/uroboros/) checks for updates to the Containers you are using, __NOT__ DockSTARTer itself.
+* Please note, Portainer and Ouroboros are enabled by default. [Portainer](https://hub.docker.com/r/portainer/portainer/) provides a snazzy management interface at `your.ip.address:9000` and [Ouroboros](https://hub.docker.com/r/pyouroboros/uroboros/) checks for updates to the Containers you are using, __NOT__ DockSTARTer itself.
 See [here](https://github.com/GhostWriters/DockSTARTer/wiki/Frequently-Asked-Questions#ouroboros-and-portainer-i-didnt-select-them-but-they-installed-anyway) for a (little) more or you can disable them if you wish.
