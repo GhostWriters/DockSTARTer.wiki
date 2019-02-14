@@ -23,7 +23,7 @@ Once you locate the offending service then you can choose what to do.
 
 # Resolutions/Solutions:
 
-Example: If you have avahi-daemon installed this will conflict with _udp/5353_ port usage for iTunes in Plex if selected.  This will cause the script to exit.   
+**Example:** If you have avahi-daemon installed this will conflict with _udp/5353_ port usage for iTunes in Plex if selected.  This will cause the script to exit with the [ERROR] and a [FATAL].   
 
 One resolution is to change the port being bound during configuration.  During configuration change the external port exposed from _5353_ to _5354_.
 
