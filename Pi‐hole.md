@@ -4,6 +4,14 @@ Pi-hole takes over the local DNS service and may conflict with existing DNS serv
 
 On Ubuntu 18.04 and newer you will have `netplan` controlling your network and should see https://netplan.io/ for examples on how to configure it. You need to set your nameserver to use your LAN's DNS or a public DNS such as `1.1.1.1` before proceeding with any instructions below.
 
+## Resolvconf
+
+On Ubuntu 18.04, resolveconf was removed as the default means to control DNS.  In addition to the settings mentioned regarding netplan, we recommend setting up resolvconf. 
+
+To install run `sudo apt install resolvconf`
+Edit `/etc/resolvconf/resolv.conf.d/head` using sudo and enter `nameserver 1.1.1.1` and `nameserver 8.8.8.8` on the first uncommented line.
+Restart the service `sudo service resolvconf restart`
+
 ## Stop systemd-resolv from listening on port 53
 
 Edit `/etc/systemd/resolved.conf` and set `DNSStubListener=no` (make sure it is not commented out with a `#` at the beginning of the line) and then run `sudo systemctl restart systemd-resolved`
