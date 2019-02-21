@@ -10,7 +10,7 @@ On Ubuntu 18.04, resolveconf was removed as the default means to control DNS.  I
 
 To install run `sudo apt install resolvconf`
 
-Edit `/etc/resolvconf/resolv.conf.d/head` using sudo and enter `nameserver 1.1.1.1` and `nameserver 8.8.8.8` on the first uncommented line.
+Edit `/etc/resolvconf/resolv.conf.d/head` using sudo and enter `nameserver 1.1.1.1` on the first uncommented line.
 
 Restart the service `sudo service resolvconf restart`
 
