@@ -9,7 +9,9 @@ On Ubuntu 18.04 and newer you will have `netplan` controlling your network and s
 On Ubuntu 18.04, resolveconf was removed as the default means to control DNS.  In addition to the settings mentioned regarding netplan, we recommend setting up resolvconf. 
 
 To install run `sudo apt install resolvconf`
+
 Edit `/etc/resolvconf/resolv.conf.d/head` using sudo and enter `nameserver 1.1.1.1` and `nameserver 8.8.8.8` on the first uncommented line.
+
 Restart the service `sudo service resolvconf restart`
 
 ## Stop systemd-resolv from listening on port 53
