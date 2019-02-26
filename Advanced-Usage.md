@@ -72,7 +72,7 @@ You may also need to fill in or adjust any other variables prefixed with the `AP
 * Please note, Portainer and Ouroboros are enabled by default. [Portainer](https://hub.docker.com/r/portainer/portainer/) provides a snazzy management interface at `your.ip.address:9000` and [Ouroboros](https://hub.docker.com/r/pyouroboros/uroboros/) checks for updates to the Containers you are using, __NOT__ DockSTARTer itself.
 See [here](https://github.com/GhostWriters/DockSTARTer/wiki/Frequently-Asked-Questions#ouroboros-and-portainer-i-didnt-select-them-but-they-installed-anyway) for a (little) more or you can disable them if you wish.
 
-#### To Prune DockSTARTer:
+#### To clean up DockSTARTer any previous images at any time:
 ```
 sudo ds -p
 ```
